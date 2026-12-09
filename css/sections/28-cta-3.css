@@ -1,0 +1,25 @@
+.s-cta-3{background:var(--navy)}
+.s-cta-3 .s-cta-3__bg{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.s-cta-3 .s-cta-3__illus{position:absolute;width:360px;height:360px;opacity:0.35}
+.s-cta-3 .s-cta-3__illus--tl{left:-90px;top:-50px}
+.s-cta-3 .s-cta-3__illus--tr{right:-90px;top:-50px}
+.s-cta-3 .s-cta-3__illus--bl{left:-90px;bottom:-50px}
+.s-cta-3 .s-cta-3__illus--br{right:-90px;bottom:-50px}
+.s-cta-3 .s-cta-3__g{position:absolute}
+.s-cta-3 .s-cta-3__g img{position:absolute;display:block;max-width:none;width:100%;height:100%}
+.s-cta-3 .s-cta-3__g--waves{inset:15.84% 0}
+.s-cta-3 .s-cta-3__g--waves img{inset:-0.41% -0.28%;width:auto;height:auto}
+.s-cta-3 .s-cta-3__g--arcsa{inset:5.56% 8.33% 0 0}
+.s-cta-3 .s-cta-3__g--arcsa img{inset:-0.29% -0.3%;width:auto;height:auto}
+.s-cta-3 .s-cta-3__g--arcsb{inset:9.72% 8.89% 8.89% 9.72%}
+.s-cta-3 .s-cta-3__container{display:flex;flex-direction:column;align-items:center;gap:20px;max-width:760px;text-align:center}
+.s-cta-3 .s-cta-3__title{font:700 36px/1.278 var(--font-body);color:#fff}
+.s-cta-3 .s-cta-3__text{font:300 17px/1.647 var(--font-body);color:#fff}
+.s-cta-3 .s-cta-3__btn{padding:14px 28px}
+@media (max-width:767px){
+.s-cta-3{padding:56px 20px}
+.s-cta-3 .s-cta-3__title{font-size:28px}
+.s-cta-3 .s-cta-3__text{font-size:16px}
+.s-cta-3 .s-cta-3__btn{width:100%;white-space:normal}
+.s-cta-3 .s-cta-3__illus{width:240px;height:240px}
+}

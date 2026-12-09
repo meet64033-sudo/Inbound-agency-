@@ -1,0 +1,34 @@
+.s-ebook-form .s-ebook-form__ill{position:absolute;width:360px;height:360px;opacity:0.5;overflow:hidden}
+.s-ebook-form .s-ebook-form__ill--tl{left:-90px;top:-50px}
+.s-ebook-form .s-ebook-form__ill--tr{right:-90px;top:-50px}
+.s-ebook-form .s-ebook-form__ill--bl{left:-90px;bottom:-50px}
+.s-ebook-form .s-ebook-form__ill--br{right:-90px;bottom:-50px}
+.s-ebook-form .s-ebook-form__piece{position:absolute;display:block}
+.s-ebook-form .s-ebook-form__piece img{position:absolute;inset:0;width:100%;height:100%;max-width:none}
+.s-ebook-form .s-ebook-form__piece--arcs1{inset:5.56% 8.33% 0 0}
+.s-ebook-form .s-ebook-form__piece--arcs1 img{inset:-0.29% -0.3%;width:auto;height:auto}
+.s-ebook-form .s-ebook-form__piece--arcs2{inset:9.72% 8.89% 8.89% 9.72%}
+.s-ebook-form .s-ebook-form__piece--dots1{inset:6.67% 7.78% 7.78% 6.67%}
+.s-ebook-form .s-ebook-form__container{max-width:1100px}
+.s-ebook-form .s-ebook-form__columns{display:flex;flex-wrap:wrap;gap:72px;align-items:center;width:100%}
+.s-ebook-form .s-ebook-form__cover{flex:1 0 0;max-width:420px;min-width:264px;height:520px;border-radius:16px;overflow:hidden}
+.s-ebook-form .s-ebook-form__cover img{width:100%;height:100%;object-fit:cover}
+.s-ebook-form .s-ebook-form__form{flex:1 0 0;min-width:264px;display:flex;flex-direction:column;align-items:flex-start;gap:20px}
+.s-ebook-form .s-ebook-form__eyebrow{background:#e3f5f5;color:var(--navy)}
+.s-ebook-form .s-ebook-form__title{font:700 36px/1.278 var(--font-body);color:var(--navy)}
+.s-ebook-form .s-ebook-form__text{font:400 17px/1.647 var(--font-body);color:#3b4558}
+.s-ebook-form .s-ebook-form__checks{display:flex;flex-direction:column;gap:10px;width:100%;color:#3b4558}
+.s-ebook-form .s-ebook-form__field{flex:none;width:100%}
+.s-ebook-form .s-ebook-form__btn{width:100%;padding-top:14px;padding-bottom:14px}
+@media (max-width:1024px){
+  .s-ebook-form .s-ebook-form__columns{gap:40px}
+}
+@media (max-width:767px){
+  .s-ebook-form.section{padding:56px 20px}
+  .s-ebook-form .s-ebook-form__ill{display:none}
+  .s-ebook-form .s-ebook-form__columns{flex-direction:column;flex-wrap:nowrap;align-items:stretch;gap:32px}
+  .s-ebook-form .s-ebook-form__cover{flex:none;max-width:320px;width:100%;height:auto;aspect-ratio:420/520;margin:0 auto}
+  .s-ebook-form .s-ebook-form__form{flex:none;min-width:0}
+  .s-ebook-form .s-ebook-form__title{font-size:28px}
+  .s-ebook-form .s-ebook-form__text{font-size:16px}
+}

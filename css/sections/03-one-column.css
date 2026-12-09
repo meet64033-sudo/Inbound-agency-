@@ -1,0 +1,39 @@
+.s-one-column{background:#fff}
+.s-one-column__bg{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.s-one-column__illus{position:absolute;width:360px;height:360px;opacity:.5;overflow:hidden}
+.s-one-column__illus--dots{left:-90px;top:-50px}
+.s-one-column__illus--crosses{right:-90px;bottom:-50px}
+.s-one-column__g{position:absolute}
+.s-one-column__g img{position:absolute;max-width:none;left:0;top:0;width:100%;height:100%}
+.s-one-column__g--dots{inset:6.67% 7.78% 7.78% 6.67%}
+.s-one-column__g--crosses{inset:7.78%}
+.s-one-column__g--crosses img{left:-.33%;top:-.33%;width:100.66%;height:100.66%}
+
+.s-one-column__container{max-width:860px;display:flex;flex-direction:column;gap:56px;align-items:center}
+.s-one-column__heading{display:flex;flex-direction:column;gap:16px;align-items:center;width:100%}
+.s-one-column .s-one-column__eyebrow{background:#e3f5f5;color:var(--navy)}
+.s-one-column__title{max-width:820px;font:700 38px/1.263 var(--font-body);color:var(--navy);text-align:center}
+.s-one-column__divider{display:block;width:72px;height:4px;border-radius:2px;background:var(--teal)}
+.s-one-column__text{width:100%;font:400 18px/1.667 var(--font-body);color:#3b4558;text-align:center}
+.s-one-column__stats{display:flex;flex-wrap:wrap;gap:24px 48px;justify-content:center;width:100%;margin:0}
+.s-one-column__stat{display:flex;flex-direction:column;gap:4px;align-items:center;margin:0}
+.s-one-column__stat-value{font:700 36px/normal var(--font-head);color:var(--navy);margin:0}
+.s-one-column__stat-label{font:400 15px/normal var(--font-body);color:var(--text-muted);margin:0}
+
+@media (max-width:1024px){
+  .s-one-column{padding:72px 24px}
+}
+@media (max-width:767px){
+  .s-one-column{padding:56px 20px}
+  .s-one-column__container{gap:36px}
+  .s-one-column__title{font-size:30px}
+  .s-one-column__text{font-size:16px;line-height:1.65}
+  .s-one-column__stat-value{font-size:30px}
+  .s-one-column__illus{width:240px;height:240px}
+}
+@media (max-width:480px){
+  .s-one-column{padding:48px 16px}
+  .s-one-column__title{font-size:28px}
+  .s-one-column__stats{gap:24px 32px}
+  .s-one-column__illus{display:none}
+}

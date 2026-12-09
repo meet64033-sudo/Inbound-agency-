@@ -1,0 +1,2160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Landing Page</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@300;400;600;700&family=Rubik:wght@300;400;500;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header class="s-header" id="top">
+  <div class="s-header__bar">
+    <a class="s-header__logo" href="#top" aria-label="Inbound Agency home">
+      <img class="s-header__logo-mark" src="assets/01-header-logo-mark.svg" alt="" width="40" height="40">
+      <span class="s-header__wordmark">
+        <span class="s-header__brand">Inbound</span>
+        <span class="s-header__tag">AGENCY</span>
+      </span>
+    </a>
+    <button class="s-header__toggle" type="button" aria-expanded="false" aria-controls="s-header-menu" aria-label="Open menu">
+      <img class="s-header__toggle-icon" src="assets/01-header-menu-icon.svg" alt="" width="24" height="24">
+    </button>
+  </div>
+  <nav class="s-header__menu" id="s-header-menu" aria-label="Main navigation" hidden>
+    <ul class="s-header__list">
+      <li><a class="s-header__link" href="#top">Home</a></li>
+      <li><a class="s-header__link" href="#services">Services</a></li>
+      <li><a class="s-header__link" href="#features">Why us</a></li>
+      <li><a class="s-header__link" href="#case-studies">Case studies</a></li>
+      <li><a class="s-header__link s-header__link--cta" href="#subscribe">Contact us</a></li>
+    </ul>
+  </nav>
+</header>
+
+<main>
+<section class="s-hero section" id="hero">
+  <div class="s-hero__photo" aria-hidden="true">
+    <img src="assets/02-hero-bg.jpg" alt="">
+    <div class="s-hero__overlay"></div>
+  </div>
+  <div class="s-hero__bg" aria-hidden="true">
+    <div class="s-hero__illus s-hero__illus--rings">
+      <div class="s-hero__g s-hero__g--rings-outer"><img src="assets/illus-rings-teal-outer.svg" alt=""></div>
+      <div class="s-hero__g s-hero__g--rings-inner"><img src="assets/illus-rings-teal-inner.svg" alt=""></div>
+    </div>
+    <div class="s-hero__illus s-hero__illus--waves">
+      <div class="s-hero__g s-hero__g--waves"><img src="assets/illus-waves-white.svg" alt=""></div>
+    </div>
+  </div>
+  <div class="s-hero__container container">
+    <div class="s-hero__copy">
+      <span class="eyebrow s-hero__eyebrow">Free guide for marketers</span>
+      <h1 class="s-hero__title">Turn more visitors into qualified leads with a page built to convert</h1>
+      <p class="s-hero__lead">Our proven landing page framework combines clear messaging, fast-loading design and a frictionless form, so every visitor knows exactly what to do next. Download the free guide and see how teams lift conversions within weeks.</p>
+      <ul class="s-hero__benefits">
+        <li class="check-item"><img src="assets/icon-check.svg" alt="" width="22" height="22"><span>Step-by-step layout checklist used by high-converting teams</span></li>
+        <li class="check-item"><img src="assets/icon-check.svg" alt="" width="22" height="22"><span>Copywriting templates for headlines, benefits and calls to action</span></li>
+        <li class="check-item"><img src="assets/icon-check.svg" alt="" width="22" height="22"><span>A/B testing playbook with real before and after examples</span></li>
+        <li class="check-item"><img src="assets/icon-check.svg" alt="" width="22" height="22"><span>Mobile-first design tips that keep bounce rates low</span></li>
+      </ul>
+      <p class="s-hero__trust">Trusted by 3,000+ marketing teams worldwide</p>
+    </div>
+    <form class="s-hero__card" action="#" method="post">
+      <h2 class="s-hero__card-title">Download the free guide</h2>
+      <p class="s-hero__card-text">Enter your details and we will send it to your inbox instantly.</p>
+      <div class="s-hero__row">
+        <div class="field"><label for="s-hero-first">First name</label><input id="s-hero-first" name="firstname" type="text" placeholder="Jane" autocomplete="given-name"></div>
+        <div class="field"><label for="s-hero-last">Last name</label><input id="s-hero-last" name="lastname" type="text" placeholder="Cooper" autocomplete="family-name"></div>
+      </div>
+      <div class="field"><label for="s-hero-company">Company name</label><input id="s-hero-company" name="company" type="text" placeholder="Acme Industries" autocomplete="organization"></div>
+      <div class="field"><label for="s-hero-email">Business email</label><input id="s-hero-email" name="email" type="email" placeholder="jane@acme.com" autocomplete="email" required></div>
+      <button class="btn s-hero__submit" type="submit">Get my free copy</button>
+      <p class="s-hero__note">No spam, ever. Unsubscribe in one click.</p>
+    </form>
+  </div>
+</section>
+
+<section class="s-one-column section" id="about">
+  <div class="s-one-column__bg" aria-hidden="true">
+    <div class="s-one-column__illus s-one-column__illus--dots">
+      <div class="s-one-column__g s-one-column__g--dots"><img src="assets/illus-dots-violet.svg" alt=""></div>
+    </div>
+    <div class="s-one-column__illus s-one-column__illus--crosses">
+      <div class="s-one-column__g s-one-column__g--crosses"><img src="assets/illus-crosses-sky.svg" alt=""></div>
+    </div>
+  </div>
+  <div class="s-one-column__container container">
+    <div class="s-one-column__heading">
+      <span class="eyebrow s-one-column__eyebrow">About the framework</span>
+      <h2 class="s-one-column__title">A simple, proven approach to landing pages that people actually finish reading</h2>
+      <span class="s-one-column__divider" aria-hidden="true"></span>
+    </div>
+    <p class="s-one-column__text">Great landing pages are not an accident. They start with a single clear promise, back it up with proof, and remove every obstacle between the visitor and the next step. Over the last twelve years we have refined this approach across hundreds of campaigns in software, healthcare, education and professional services.</p>
+    <p class="s-one-column__text">Whether you are launching a new product, promoting an event or growing your email list, the same principles apply: speak to one audience, make one offer, and measure everything. The guide walks you through each stage with practical examples you can adapt in an afternoon.</p>
+    <dl class="s-one-column__stats">
+      <div class="s-one-column__stat"><dt class="s-one-column__stat-value">3,000+</dt><dd class="s-one-column__stat-label">Projects delivered</dd></div>
+      <div class="s-one-column__stat"><dt class="s-one-column__stat-value">98%</dt><dd class="s-one-column__stat-label">Client satisfaction</dd></div>
+      <div class="s-one-column__stat"><dt class="s-one-column__stat-value">12 yrs</dt><dd class="s-one-column__stat-label">Industry experience</dd></div>
+    </dl>
+  </div>
+</section>
+
+<section class="s-two-column section" id="how-we-work">
+  <div class="s-two-column__bg" aria-hidden="true">
+    <div class="s-two-column__illus s-two-column__illus--window">
+      <div class="s-two-column__g s-two-column__g--window-outer"><img src="assets/illus-uiwindow-orange-outer.svg" alt=""></div>
+      <div class="s-two-column__g s-two-column__g--window-inner"><img src="assets/illus-uiwindow-orange-inner.svg" alt=""></div>
+    </div>
+    <div class="s-two-column__illus s-two-column__illus--rings">
+      <div class="s-two-column__g s-two-column__g--rings-outer"><img src="assets/illus-rings-amber-outer.svg" alt=""></div>
+      <div class="s-two-column__g s-two-column__g--rings-inner"><img src="assets/illus-rings-amber-inner.svg" alt=""></div>
+    </div>
+  </div>
+  <div class="s-two-column__container container">
+    <div class="s-two-column__heading">
+      <span class="eyebrow s-two-column__eyebrow">How we work</span>
+      <h2 class="s-two-column__title">Two ways we help you win more customers</h2>
+      <p class="s-two-column__subtitle">Strategy and design work hand in hand, so your message and your layout reinforce each other at every step of the visitor journey.</p>
+      <span class="s-two-column__divider" aria-hidden="true"></span>
+    </div>
+    <div class="s-two-column__row">
+      <img class="s-two-column__img" src="assets/04-two-column-strategy.jpg" alt="Colleagues reviewing a website layout together on a large monitor" width="1000" height="800">
+      <div class="s-two-column__text">
+        <span class="eyebrow s-two-column__eyebrow">Strategy</span>
+        <h3 class="s-two-column__h3">Clear messaging that speaks to your ideal customer</h3>
+        <p class="s-two-column__p">We start by understanding who your visitors are and what they need. From the headline to the final call to action, every line of copy is written to answer one question: why should I choose you?</p>
+        <ul class="s-two-column__list">
+          <li class="check-item"><img src="assets/icon-check.svg" alt="" width="22" height="22"><span>Audience research and positioning workshop</span></li>
+          <li class="check-item"><img src="assets/icon-check.svg" alt="" width="22" height="22"><span>Headline and offer testing</span></li>
+          <li class="check-item"><img src="assets/icon-check.svg" alt="" width="22" height="22"><span>Benefit-led copy that builds trust</span></li>
+        </ul>
+        <a class="s-two-column__link" href="#">See how it works <img src="assets/icon-arrow-right.svg" alt="" width="16" height="16"></a>
+      </div>
+    </div>
+    <div class="s-two-column__row">
+      <div class="s-two-column__text">
+        <span class="eyebrow s-two-column__eyebrow">Design</span>
+        <h3 class="s-two-column__h3">Layouts that guide the eye and drive action</h3>
+        <p class="s-two-column__p">Strong visual hierarchy, generous white space and accessible color contrast make your page easy to scan on any device. Every section is built to lead naturally to the next step.</p>
+        <ul class="s-two-column__list">
+          <li class="check-item"><img src="assets/icon-check.svg" alt="" width="22" height="22"><span>Responsive grid tested on 20+ devices</span></li>
+          <li class="check-item"><img src="assets/icon-check.svg" alt="" width="22" height="22"><span>WCAG AA contrast and readable type</span></li>
+          <li class="check-item"><img src="assets/icon-check.svg" alt="" width="22" height="22"><span>Fast load times under two seconds</span></li>
+        </ul>
+        <a class="s-two-column__link" href="#">View design principles <img src="assets/icon-arrow-right.svg" alt="" width="16" height="16"></a>
+      </div>
+      <img class="s-two-column__img" src="assets/04-two-column-design.jpg" alt="Designer working on a website layout at a desk with a laptop and monitor" width="1000" height="800">
+    </div>
+  </div>
+</section>
+
+<section class="s-two-column-cta section" id="services">
+  <div class="s-two-column-cta__bg" aria-hidden="true">
+    <div class="s-two-column-cta__illus s-two-column-cta__illus--arcs">
+      <div class="s-two-column-cta__g s-two-column-cta__g--arcs-outer"><img src="assets/illus-arcs-sky-outer.svg" alt=""></div>
+      <div class="s-two-column-cta__g s-two-column-cta__g--arcs-inner"><img src="assets/illus-arcs-sky-inner.svg" alt=""></div>
+    </div>
+    <div class="s-two-column-cta__illus s-two-column-cta__illus--dots">
+      <div class="s-two-column-cta__g s-two-column-cta__g--dots"><img src="assets/illus-dots-mint.svg" alt=""></div>
+    </div>
+  </div>
+  <div class="s-two-column-cta__container container">
+    <div class="s-two-column-cta__heading">
+      <span class="eyebrow s-two-column-cta__eyebrow">Services</span>
+      <h2 class="s-two-column-cta__title">Solutions built around your business goals</h2>
+      <p class="s-two-column-cta__subtitle">Choose the engagement that fits your team today and scale up as your campaigns grow.</p>
+      <span class="s-two-column-cta__divider" aria-hidden="true"></span>
+    </div>
+    <div class="s-two-column-cta__row">
+      <img class="s-two-column-cta__img" src="assets/05-two-column-cta-pages.jpg" alt="Two colleagues building landing pages on desktop monitors" width="1000" height="750">
+      <div class="s-two-column-cta__text">
+        <span class="eyebrow s-two-column-cta__eyebrow">Landing pages</span>
+        <h3 class="s-two-column-cta__h3">Launch focused pages in days, not months</h3>
+        <p class="s-two-column-cta__p">Our modular page system lets your team publish new campaign pages quickly without sacrificing brand quality. Every template is tested for speed, clarity and conversion.</p>
+        <ul class="s-two-column-cta__list">
+          <li class="check-item"><img src="assets/icon-check.svg" alt="" width="22" height="22"><span>Drag-and-drop sections you can reuse</span></li>
+          <li class="check-item"><img src="assets/icon-check.svg" alt="" width="22" height="22"><span>Built-in forms with CRM sync</span></li>
+          <li class="check-item"><img src="assets/icon-check.svg" alt="" width="22" height="22"><span>Pre-launch performance and accessibility checks</span></li>
+        </ul>
+        <a class="btn s-two-column-cta__btn" href="#subscribe">Start your first page</a>
+      </div>
+    </div>
+    <div class="s-two-column-cta__row">
+      <div class="s-two-column-cta__text">
+        <span class="eyebrow s-two-column-cta__eyebrow">Growth support</span>
+        <h3 class="s-two-column-cta__h3">A strategist beside you at every step</h3>
+        <p class="s-two-column-cta__p">Get regular reviews, clear priorities and hands-on help with copy, design and testing. We act as an extension of your marketing team and share every insight we learn.</p>
+        <ul class="s-two-column-cta__list">
+          <li class="check-item"><img src="assets/icon-check.svg" alt="" width="22" height="22"><span>Monthly performance reviews with next steps</span></li>
+          <li class="check-item"><img src="assets/icon-check.svg" alt="" width="22" height="22"><span>Priority support from a named expert</span></li>
+          <li class="check-item"><img src="assets/icon-check.svg" alt="" width="22" height="22"><span>Experiment roadmap based on your data</span></li>
+        </ul>
+        <a class="btn s-two-column-cta__btn" href="#subscribe">Talk to a strategist</a>
+      </div>
+      <img class="s-two-column-cta__img" src="assets/05-two-column-cta-support.jpg" alt="Smiling support strategist wearing a headset at a laptop" width="1000" height="750">
+    </div>
+  </div>
+</section>
+
+<section class="s-three-column-features section" id="features">
+  <div class="s-three-column-features__bg" aria-hidden="true">
+    <div class="s-three-column-features__illus s-three-column-features__illus--blob">
+      <div class="s-three-column-features__g s-three-column-features__g--blob-1"><img src="assets/illus-blob-amber-1.svg" alt=""></div>
+      <div class="s-three-column-features__g s-three-column-features__g--blob-2"><img src="assets/illus-blob-amber-2.svg" alt=""></div>
+      <div class="s-three-column-features__g s-three-column-features__g--blob-3"><img src="assets/illus-blob-amber-3.svg" alt=""></div>
+    </div>
+    <div class="s-three-column-features__illus s-three-column-features__illus--window">
+      <div class="s-three-column-features__g s-three-column-features__g--window-outer"><img src="assets/illus-uiwindow-teal-outer.svg" alt=""></div>
+      <div class="s-three-column-features__g s-three-column-features__g--window-inner"><img src="assets/illus-uiwindow-teal-inner.svg" alt=""></div>
+    </div>
+  </div>
+  <div class="s-three-column-features__container container">
+    <div class="s-three-column-features__heading">
+      <span class="eyebrow s-three-column-features__eyebrow">Why teams choose us</span>
+      <h2 class="s-three-column-features__title">Everything you need to turn clicks into customers</h2>
+      <p class="s-three-column-features__subtitle">Six core capabilities work together so every page you launch is fast, focused and measurable.</p>
+      <span class="s-three-column-features__divider" aria-hidden="true"></span>
+    </div>
+    <div class="s-three-column-features__grid">
+      <article class="s-three-column-features__card">
+        <span class="s-three-column-features__icon"><img src="assets/06-three-column-features-icon-1.svg" alt="" width="28" height="28"></span>
+        <h3 class="s-three-column-features__card-title">Audience targeting</h3>
+        <p class="s-three-column-features__card-text">Define your ideal customer profile and tailor every headline, image and offer to the people most likely to convert.</p>
+        <a class="s-three-column-features__link" href="#">Read more <img src="assets/icon-arrow-right.svg" alt="" width="16" height="16"></a>
+      </article>
+      <article class="s-three-column-features__card">
+        <span class="s-three-column-features__icon"><img src="assets/06-three-column-features-icon-2.svg" alt="" width="28" height="28"></span>
+        <h3 class="s-three-column-features__card-title">Conversion-focused copy</h3>
+        <p class="s-three-column-features__card-text">Benefit-led messaging that answers objections early, builds trust with proof and ends with one clear call to action.</p>
+        <a class="s-three-column-features__link" href="#">Read more <img src="assets/icon-arrow-right.svg" alt="" width="16" height="16"></a>
+      </article>
+      <article class="s-three-column-features__card">
+        <span class="s-three-column-features__icon"><img src="assets/06-three-column-features-icon-3.svg" alt="" width="28" height="28"></span>
+        <h3 class="s-three-column-features__card-title">Secure data handling</h3>
+        <p class="s-three-column-features__card-text">Forms and integrations follow GDPR and CCPA best practices, so lead data stays protected from the very first click.</p>
+        <a class="s-three-column-features__link" href="#">Read more <img src="assets/icon-arrow-right.svg" alt="" width="16" height="16"></a>
+      </article>
+      <article class="s-three-column-features__card">
+        <span class="s-three-column-features__icon"><img src="assets/06-three-column-features-icon-4.svg" alt="" width="28" height="28"></span>
+        <h3 class="s-three-column-features__card-title">Lightning-fast pages</h3>
+        <p class="s-three-column-features__card-text">Optimized images, lean code and global hosting keep load times under two seconds on both mobile and desktop.</p>
+        <a class="s-three-column-features__link" href="#">Read more <img src="assets/icon-arrow-right.svg" alt="" width="16" height="16"></a>
+      </article>
+      <article class="s-three-column-features__card">
+        <span class="s-three-column-features__icon"><img src="assets/06-three-column-features-icon-5.svg" alt="" width="28" height="28"></span>
+        <h3 class="s-three-column-features__card-title">Analytics and reporting</h3>
+        <p class="s-three-column-features__card-text">See which sources, sections and variants drive leads, with dashboards that your whole team can understand at a glance.</p>
+        <a class="s-three-column-features__link" href="#">Read more <img src="assets/icon-arrow-right.svg" alt="" width="16" height="16"></a>
+      </article>
+      <article class="s-three-column-features__card">
+        <span class="s-three-column-features__icon"><img src="assets/06-three-column-features-icon-6.svg" alt="" width="28" height="28"></span>
+        <h3 class="s-three-column-features__card-title">Dedicated support</h3>
+        <p class="s-three-column-features__card-text">A named strategist guides every launch and stays on call for tests, tweaks and fresh campaign ideas whenever you need them.</p>
+        <a class="s-three-column-features__link" href="#">Read more <img src="assets/icon-arrow-right.svg" alt="" width="16" height="16"></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="s-subscribe-newsletter section" id="subscribe">
+  <div class="s-subscribe-newsletter__bg" aria-hidden="true">
+    <div class="s-subscribe-newsletter__illus s-subscribe-newsletter__illus--waves">
+      <div class="s-subscribe-newsletter__g s-subscribe-newsletter__g--waves"><img src="assets/illus-waves-teal.svg" alt=""></div>
+    </div>
+    <div class="s-subscribe-newsletter__illus s-subscribe-newsletter__illus--arcs">
+      <div class="s-subscribe-newsletter__g s-subscribe-newsletter__g--arcs-outer"><img src="assets/illus-arcs-white-outer.svg" alt=""></div>
+      <div class="s-subscribe-newsletter__g s-subscribe-newsletter__g--arcs-inner"><img src="assets/illus-arcs-white-inner.svg" alt=""></div>
+    </div>
+  </div>
+  <div class="s-subscribe-newsletter__container container">
+    <div class="s-subscribe-newsletter__copy">
+      <span class="eyebrow s-subscribe-newsletter__eyebrow">Weekly insights</span>
+      <h2 class="s-subscribe-newsletter__title">Get conversion tips in your inbox every week</h2>
+      <p class="s-subscribe-newsletter__text">Join 25,000 marketers who read our short, practical newsletter. One idea, one real example and one action you can use the same day.</p>
+    </div>
+    <form class="s-subscribe-newsletter__form" action="#" method="post">
+      <div class="s-subscribe-newsletter__row">
+        <label class="s-subscribe-newsletter__label" for="s-subscribe-email">Email address</label>
+        <input class="s-subscribe-newsletter__input" id="s-subscribe-email" name="email" type="email" placeholder="Enter your email address" autocomplete="email" required>
+        <button class="btn s-subscribe-newsletter__btn" type="submit">Subscribe</button>
+      </div>
+      <p class="s-subscribe-newsletter__note">We respect your privacy. Unsubscribe at any time.</p>
+    </form>
+  </div>
+</section>
+
+<section class="s-three-column-image-cards section" id="case-studies">
+  <div class="s-three-column-image-cards__bg" aria-hidden="true">
+    <div class="s-three-column-image-cards__illus s-three-column-image-cards__illus--crosses">
+      <div class="s-three-column-image-cards__g s-three-column-image-cards__g--crosses"><img src="assets/illus-crosses-teal.svg" alt=""></div>
+    </div>
+    <div class="s-three-column-image-cards__illus s-three-column-image-cards__illus--blob">
+      <div class="s-three-column-image-cards__g s-three-column-image-cards__g--blob-1"><img src="assets/illus-blob-orange-1.svg" alt=""></div>
+      <div class="s-three-column-image-cards__g s-three-column-image-cards__g--blob-2"><img src="assets/illus-blob-orange-2.svg" alt=""></div>
+      <div class="s-three-column-image-cards__g s-three-column-image-cards__g--blob-3"><img src="assets/illus-blob-orange-3.svg" alt=""></div>
+    </div>
+  </div>
+  <div class="s-three-column-image-cards__container container">
+    <div class="s-three-column-image-cards__heading">
+      <span class="eyebrow s-three-column-image-cards__eyebrow">Case studies</span>
+      <h2 class="s-three-column-image-cards__title">Real results from real campaigns</h2>
+      <p class="s-three-column-image-cards__subtitle">See how businesses like yours increased leads, bookings and enrolments with focused landing pages.</p>
+      <span class="s-three-column-image-cards__divider" aria-hidden="true"></span>
+    </div>
+    <div class="s-three-column-image-cards__cards">
+      <article class="s-three-column-image-cards__card">
+        <img class="s-three-column-image-cards__img" src="assets/08-three-column-image-cards-saas.jpg" alt="Software team celebrating results on a laptop" width="1000" height="667">
+        <div class="s-three-column-image-cards__body">
+          <span class="eyebrow s-three-column-image-cards__eyebrow">SaaS</span>
+          <h3 class="s-three-column-image-cards__card-title">How a software startup doubled demo requests in 60 days</h3>
+          <p class="s-three-column-image-cards__card-text">A simplified hero, social proof above the fold and a shorter form lifted conversion from 2.1% to 4.6% in just two months.</p>
+          <a class="s-three-column-image-cards__link" href="#">Read the case study <img src="assets/icon-arrow-right.svg" alt="" width="16" height="16"></a>
+        </div>
+      </article>
+      <article class="s-three-column-image-cards__card">
+        <img class="s-three-column-image-cards__img" src="assets/08-three-column-image-cards-healthcare.jpg" alt="Doctor showing a tablet to a patient at a clinic" width="1000" height="667">
+        <div class="s-three-column-image-cards__body">
+          <span class="eyebrow s-three-column-image-cards__eyebrow">Healthcare</span>
+          <h3 class="s-three-column-image-cards__card-title">Booking more patients with a faster mobile experience</h3>
+          <p class="s-three-column-image-cards__card-text">Cutting load time by 58% and adding one-tap scheduling increased appointments booked online by 73% in the first quarter.</p>
+          <a class="s-three-column-image-cards__link" href="#">Read the case study <img src="assets/icon-arrow-right.svg" alt="" width="16" height="16"></a>
+        </div>
+      </article>
+      <article class="s-three-column-image-cards__card">
+        <img class="s-three-column-image-cards__img" src="assets/08-three-column-image-cards-education.jpg" alt="Students walking across a university campus" width="1000" height="667">
+        <div class="s-three-column-image-cards__body">
+          <span class="eyebrow s-three-column-image-cards__eyebrow">Education</span>
+          <h3 class="s-three-column-image-cards__card-title">Turning open-day visitors into enrolled students</h3>
+          <p class="s-three-column-image-cards__card-text">A story-led layout and personalized follow-up emails grew applications by 41% across three consecutive campaigns.</p>
+          <a class="s-three-column-image-cards__link" href="#">Read the case study <img src="assets/icon-arrow-right.svg" alt="" width="16" height="16"></a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="s-three-column-info-cards section" id="three-column-info-cards" aria-labelledby="s-three-column-info-cards-title">
+  <div class="s-three-column-info-cards__bg" aria-hidden="true">
+    <div class="s-three-column-info-cards__ill s-three-column-info-cards__ill--tl">
+      <div class="s-three-column-info-cards__g1"><div class="s-three-column-info-cards__g1-b"><img src="assets/illus-rings-violet-1.svg" alt=""></div></div>
+      <div class="s-three-column-info-cards__g2"><img src="assets/illus-rings-violet-2.svg" alt=""></div>
+    </div>
+    <div class="s-three-column-info-cards__ill s-three-column-info-cards__ill--br">
+      <div class="s-three-column-info-cards__g3"><div class="s-three-column-info-cards__g3-b"><img src="assets/illus-waves-sky.svg" alt=""></div></div>
+    </div>
+  </div>
+  <div class="container s-three-column-info-cards__inner">
+    <div class="s-three-column-info-cards__head">
+      <span class="s-three-column-info-cards__eyebrow">Getting started</span>
+      <h2 class="s-three-column-info-cards__title" id="s-three-column-info-cards-title">Quick answers before you begin</h2>
+      <p class="s-three-column-info-cards__sub">Three common questions we hear from new clients, answered in plain language.</p>
+      <span class="s-three-column-info-cards__divider" aria-hidden="true"></span>
+    </div>
+    <div class="s-three-column-info-cards__cards">
+      <article class="s-three-column-info-cards__card">
+        <header class="s-three-column-info-cards__card-head"><h3 class="s-three-column-info-cards__card-title">Where can I get started?</h3></header>
+        <div class="s-three-column-info-cards__card-body">
+          <p class="s-three-column-info-cards__card-label">Remember:</p>
+          <ul class="s-three-column-info-cards__list">
+            <li class="s-three-column-info-cards__item"><img src="assets/09-info-cards-icon-check.svg" alt="" width="22" height="22"><span>Book a free 30-minute strategy call</span></li>
+            <li class="s-three-column-info-cards__item"><img src="assets/09-info-cards-icon-check.svg" alt="" width="22" height="22"><span>Share your goals and current results</span></li>
+            <li class="s-three-column-info-cards__item"><img src="assets/09-info-cards-icon-check.svg" alt="" width="22" height="22"><span>Receive a clear plan within 48 hours</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="s-three-column-info-cards__card">
+        <header class="s-three-column-info-cards__card-head"><h3 class="s-three-column-info-cards__card-title">How do I measure results?</h3></header>
+        <div class="s-three-column-info-cards__card-body">
+          <p class="s-three-column-info-cards__card-label">Remember:</p>
+          <ul class="s-three-column-info-cards__list">
+            <li class="s-three-column-info-cards__item"><img src="assets/09-info-cards-icon-check.svg" alt="" width="22" height="22"><span>Track leads, sources and conversion rate</span></li>
+            <li class="s-three-column-info-cards__item"><img src="assets/09-info-cards-icon-check.svg" alt="" width="22" height="22"><span>Review weekly dashboards with your team</span></li>
+            <li class="s-three-column-info-cards__item"><img src="assets/09-info-cards-icon-check.svg" alt="" width="22" height="22"><span>Compare every variant against a baseline</span></li>
+          </ul>
+        </div>
+      </article>
+      <article class="s-three-column-info-cards__card">
+        <header class="s-three-column-info-cards__card-head"><h3 class="s-three-column-info-cards__card-title">What support is included?</h3></header>
+        <div class="s-three-column-info-cards__card-body">
+          <p class="s-three-column-info-cards__card-label">Remember:</p>
+          <ul class="s-three-column-info-cards__list">
+            <li class="s-three-column-info-cards__item"><img src="assets/09-info-cards-icon-check.svg" alt="" width="22" height="22"><span>A dedicated strategist and designer</span></li>
+            <li class="s-three-column-info-cards__item"><img src="assets/09-info-cards-icon-check.svg" alt="" width="22" height="22"><span>Priority email and chat support</span></li>
+            <li class="s-three-column-info-cards__item"><img src="assets/09-info-cards-icon-check.svg" alt="" width="22" height="22"><span>Quarterly reviews and roadmap updates</span></li>
+          </ul>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="s-three-column-icon-cards section" id="three-column-icon-cards" aria-labelledby="s-three-column-icon-cards-title">
+  <div class="s-three-column-icon-cards__bg" aria-hidden="true">
+    <div class="s-three-column-icon-cards__ill s-three-column-icon-cards__ill--tr">
+      <div class="s-three-column-icon-cards__g1"><img src="assets/illus-dots-orange.svg" alt=""></div>
+    </div>
+    <div class="s-three-column-icon-cards__ill s-three-column-icon-cards__ill--bl">
+      <div class="s-three-column-icon-cards__g2"><div class="s-three-column-icon-cards__g2-b"><img src="assets/illus-crosses-amber.svg" alt=""></div></div>
+    </div>
+  </div>
+  <div class="container s-three-column-icon-cards__inner">
+    <div class="s-three-column-icon-cards__head">
+      <span class="s-three-column-icon-cards__eyebrow">Platform</span>
+      <h2 class="s-three-column-icon-cards__title" id="s-three-column-icon-cards-title">Powerful tools that keep your team moving fast</h2>
+      <p class="s-three-column-icon-cards__sub">Everything you need to build, launch and improve landing pages in one place.</p>
+      <span class="s-three-column-icon-cards__divider" aria-hidden="true"></span>
+    </div>
+    <div class="s-three-column-icon-cards__cards">
+      <article class="s-three-column-icon-cards__card">
+        <div class="s-three-column-icon-cards__icon s-three-column-icon-cards__icon--navy"><img src="assets/10-icon-cards-icon-userwin.svg" alt="" width="32" height="32"></div>
+        <h3 class="s-three-column-icon-cards__card-title">Flexible page templates</h3>
+        <p class="s-three-column-icon-cards__card-text">Start from proven layouts for webinars, ebooks, product launches and events, then adjust colors, copy and sections to match your brand.</p>
+      </article>
+      <article class="s-three-column-icon-cards__card">
+        <div class="s-three-column-icon-cards__icon s-three-column-icon-cards__icon--teal"><img src="assets/10-icon-cards-icon-edit.svg" alt="" width="32" height="32"></div>
+        <h3 class="s-three-column-icon-cards__card-title">Smart form builder</h3>
+        <p class="s-three-column-icon-cards__card-text">Add conditional fields, progressive profiling and spam protection without writing a line of code, and send every lead straight to your CRM.</p>
+      </article>
+      <article class="s-three-column-icon-cards__card">
+        <div class="s-three-column-icon-cards__icon s-three-column-icon-cards__icon--navy"><img src="assets/10-icon-cards-icon-link.svg" alt="" width="32" height="32"></div>
+        <h3 class="s-three-column-icon-cards__card-title">One-click integrations</h3>
+        <p class="s-three-column-icon-cards__card-text">Connect email, CRM, analytics and ad platforms in minutes so leads, events and revenue data flow automatically between your tools.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="s-cta-2 section" id="cta-2" aria-labelledby="s-cta-2-title">
+  <div class="s-cta-2__bg" aria-hidden="true">
+    <div class="s-cta-2__ill s-cta-2__ill--tl">
+      <div class="s-cta-2__g1"><div class="s-cta-2__g1-b"><img src="assets/illus-uiwindow-white-1.svg" alt=""></div></div>
+      <div class="s-cta-2__g2"><img src="assets/illus-uiwindow-white-2.svg" alt=""></div>
+    </div>
+    <div class="s-cta-2__ill s-cta-2__ill--br">
+      <div class="s-cta-2__g3"><div class="s-cta-2__g3-b"><img src="assets/illus-rings-white-1.svg" alt=""></div></div>
+      <div class="s-cta-2__g4"><img src="assets/illus-rings-white-2.svg" alt=""></div>
+    </div>
+  </div>
+  <div class="container s-cta-2__inner">
+    <div class="s-cta-2__copy">
+      <h2 class="s-cta-2__title" id="s-cta-2-title">Want more details about our products?</h2>
+      <p class="s-cta-2__text">Speak with a product specialist who can walk you through features, pricing and onboarding in 20 minutes.</p>
+    </div>
+    <a class="btn s-cta-2__btn" href="#contact">Talk to an expert</a>
+  </div>
+</section>
+
+<section class="s-four-column-process section" id="four-column-process" aria-labelledby="s-four-column-process-title">
+  <div class="s-four-column-process__bg" aria-hidden="true">
+    <div class="s-four-column-process__ill s-four-column-process__ill--tr">
+      <div class="s-four-column-process__g1"><div class="s-four-column-process__g1-b"><img src="assets/illus-arcs-amber-1.svg" alt=""></div></div>
+      <div class="s-four-column-process__g2"><img src="assets/illus-arcs-amber-2.svg" alt=""></div>
+    </div>
+    <div class="s-four-column-process__ill s-four-column-process__ill--bl">
+      <div class="s-four-column-process__g3"><img src="assets/illus-dots-teal.svg" alt=""></div>
+    </div>
+  </div>
+  <div class="container s-four-column-process__inner">
+    <div class="s-four-column-process__head">
+      <span class="s-four-column-process__eyebrow">Our process</span>
+      <h2 class="s-four-column-process__title" id="s-four-column-process-title">From first call to first conversion in four steps</h2>
+      <p class="s-four-column-process__sub">A clear, repeatable workflow keeps projects on schedule and your team informed at every stage.</p>
+      <span class="s-four-column-process__divider" aria-hidden="true"></span>
+    </div>
+    <ol class="s-four-column-process__cards">
+      <li class="s-four-column-process__card">
+        <span class="s-four-column-process__num">01</span>
+        <h3 class="s-four-column-process__card-title">Discover</h3>
+        <p class="s-four-column-process__card-text">We audit your current pages, analytics and audience to uncover the biggest opportunities for growth.</p>
+      </li>
+      <li class="s-four-column-process__card">
+        <span class="s-four-column-process__num">02</span>
+        <h3 class="s-four-column-process__card-title">Design</h3>
+        <p class="s-four-column-process__card-text">Wireframes and visual concepts are shaped around your brand, your offer and your visitors.</p>
+      </li>
+      <li class="s-four-column-process__card">
+        <span class="s-four-column-process__num">03</span>
+        <h3 class="s-four-column-process__card-title">Launch</h3>
+        <p class="s-four-column-process__card-text">Your page goes live after rigorous testing across devices, browsers and form integrations.</p>
+      </li>
+      <li class="s-four-column-process__card">
+        <span class="s-four-column-process__num">04</span>
+        <h3 class="s-four-column-process__card-title">Optimize</h3>
+        <p class="s-four-column-process__card-text">We run A/B tests, review the data and keep improving results month after month.</p>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<section class="s-four-column-cards section" id="four-column-cards" aria-labelledby="s-four-column-cards-title">
+  <div class="s-four-column-cards__bg" aria-hidden="true">
+    <div class="s-four-column-cards__ill s-four-column-cards__ill--tl">
+      <div class="s-four-column-cards__g1"><img src="assets/illus-blob-mint-1.svg" alt=""></div>
+      <div class="s-four-column-cards__g2"><div class="s-four-column-cards__g2-b"><img src="assets/illus-blob-mint-2.svg" alt=""></div></div>
+      <div class="s-four-column-cards__g3"><img src="assets/illus-blob-mint-3.svg" alt=""></div>
+    </div>
+    <div class="s-four-column-cards__ill s-four-column-cards__ill--br">
+      <div class="s-four-column-cards__g4"><div class="s-four-column-cards__g4-b"><img src="assets/illus-uiwindow-violet-1.svg" alt=""></div></div>
+      <div class="s-four-column-cards__g5"><img src="assets/illus-uiwindow-violet-2.svg" alt=""></div>
+    </div>
+  </div>
+  <div class="container s-four-column-cards__inner">
+    <div class="s-four-column-cards__head">
+      <span class="s-four-column-cards__eyebrow">What we do</span>
+      <h2 class="s-four-column-cards__title" id="s-four-column-cards-title">Four services that move the needle</h2>
+      <p class="s-four-column-cards__sub">Each service is designed to work on its own or as part of a complete conversion program.</p>
+      <span class="s-four-column-cards__divider" aria-hidden="true"></span>
+    </div>
+    <ul class="s-four-column-cards__cards">
+      <li class="s-four-column-cards__card">
+        <img class="s-four-column-cards__img" src="assets/13-four-column-cards-audit.png" alt="Hands using a tablet showing analytics charts" loading="lazy">
+        <div class="s-four-column-cards__body">
+          <h3 class="s-four-column-cards__card-title">Website audits</h3>
+          <p class="s-four-column-cards__card-text">We review speed, messaging, layout and tracking, then hand you a prioritized list of fixes.</p>
+          <a class="s-four-column-cards__link" href="#">Know more <img src="assets/13-four-column-cards-arrow.svg" alt="" width="16" height="16"></a>
+        </div>
+      </li>
+      <li class="s-four-column-cards__card">
+        <img class="s-four-column-cards__img" src="assets/13-four-column-cards-copywriting.png" alt="Notebook, laptop and coffee on a wooden desk" loading="lazy">
+        <div class="s-four-column-cards__body">
+          <h3 class="s-four-column-cards__card-title">Conversion copywriting</h3>
+          <p class="s-four-column-cards__card-text">Clear, benefit-led copy for headlines, forms and calls to action that sounds like your brand.</p>
+          <a class="s-four-column-cards__link" href="#">Know more <img src="assets/13-four-column-cards-arrow.svg" alt="" width="16" height="16"></a>
+        </div>
+      </li>
+      <li class="s-four-column-cards__card">
+        <img class="s-four-column-cards__img" src="assets/13-four-column-cards-design.png" alt="Designer working on a large monitor at a desk" loading="lazy">
+        <div class="s-four-column-cards__body">
+          <h3 class="s-four-column-cards__card-title">Brand-aligned design</h3>
+          <p class="s-four-column-cards__card-text">Visual systems and page layouts that look polished and guide visitors toward one action.</p>
+          <a class="s-four-column-cards__link" href="#">Know more <img src="assets/13-four-column-cards-arrow.svg" alt="" width="16" height="16"></a>
+        </div>
+      </li>
+      <li class="s-four-column-cards__card">
+        <img class="s-four-column-cards__img" src="assets/13-four-column-cards-nurturing.png" alt="Person holding a smartphone next to a coffee and croissant" loading="lazy">
+        <div class="s-four-column-cards__body">
+          <h3 class="s-four-column-cards__card-title">Lead nurturing</h3>
+          <p class="s-four-column-cards__card-text">Email sequences and follow-ups that turn new leads into qualified sales conversations.</p>
+          <a class="s-four-column-cards__link" href="#">Know more <img src="assets/13-four-column-cards-arrow.svg" alt="" width="16" height="16"></a>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="s-cta-1-image-band section" id="cta-1-image-band" aria-labelledby="s-cta-1-image-band-title">
+  <div class="s-cta-1-image-band__photo" aria-hidden="true">
+    <img src="assets/14-cta-1-image-band-bg.png" alt="">
+    <div class="s-cta-1-image-band__overlay"></div>
+  </div>
+  <div class="s-cta-1-image-band__bg" aria-hidden="true">
+    <div class="s-cta-1-image-band__ill s-cta-1-image-band__ill--tr">
+      <div class="s-cta-1-image-band__g1"><div class="s-cta-1-image-band__g1-b"><img src="assets/illus-waves-teal.svg" alt=""></div></div>
+    </div>
+    <div class="s-cta-1-image-band__ill s-cta-1-image-band__ill--bl">
+      <div class="s-cta-1-image-band__g2"><div class="s-cta-1-image-band__g2-b"><img src="assets/illus-arcs-white-1.svg" alt=""></div></div>
+      <div class="s-cta-1-image-band__g3"><img src="assets/illus-arcs-white-2.svg" alt=""></div>
+    </div>
+  </div>
+  <div class="container s-cta-1-image-band__inner">
+    <span class="s-cta-1-image-band__eyebrow">Start today</span>
+    <h2 class="s-cta-1-image-band__title" id="s-cta-1-image-band-title">Ready to double your conversions?</h2>
+    <p class="s-cta-1-image-band__text">Book a free 30-minute strategy call and we will review your current landing page, highlight quick wins and outline a clear plan to grow your lead flow.</p>
+    <div class="s-cta-1-image-band__actions">
+      <a class="btn s-cta-1-image-band__btn" href="#contact">Book a free call</a>
+      <a class="btn s-cta-1-image-band__btn s-cta-1-image-band__btn--outline" href="#pricing">View pricing</a>
+    </div>
+  </div>
+</section>
+
+<section class="s-four-column-image-cards section" id="four-column-image-cards" aria-labelledby="s-four-column-image-cards-title">
+  <div class="s-four-column-image-cards__bg" aria-hidden="true">
+    <div class="s-four-column-image-cards__ill s-four-column-image-cards__ill--tl">
+      <div class="s-four-column-image-cards__g1"><div class="s-four-column-image-cards__g1-b"><img src="assets/illus-crosses-violet.svg" alt=""></div></div>
+    </div>
+    <div class="s-four-column-image-cards__ill s-four-column-image-cards__ill--br">
+      <div class="s-four-column-image-cards__g2"><img src="assets/illus-blob-sky-1.svg" alt=""></div>
+      <div class="s-four-column-image-cards__g3"><div class="s-four-column-image-cards__g3-b"><img src="assets/illus-blob-sky-2.svg" alt=""></div></div>
+      <div class="s-four-column-image-cards__g4"><img src="assets/illus-blob-sky-3.svg" alt=""></div>
+    </div>
+  </div>
+  <div class="container s-four-column-image-cards__inner">
+    <div class="s-four-column-image-cards__head">
+      <span class="s-four-column-image-cards__eyebrow">Our team</span>
+      <h2 class="s-four-column-image-cards__title" id="s-four-column-image-cards-title">The people behind every project</h2>
+      <p class="s-four-column-image-cards__sub">A small, senior team that cares about craft, communication and results.</p>
+      <span class="s-four-column-image-cards__divider" aria-hidden="true"></span>
+    </div>
+    <ul class="s-four-column-image-cards__cards">
+      <li class="s-four-column-image-cards__card">
+        <img class="s-four-column-image-cards__img" src="assets/15-four-column-image-cards-discovery.png" alt="Team members collaborating around a table in a workshop" loading="lazy">
+        <h3 class="s-four-column-image-cards__card-title">Discovery workshop</h3>
+        <p class="s-four-column-image-cards__card-text">We run a focused session to uncover goals, audiences and the biggest opportunities.</p>
+      </li>
+      <li class="s-four-column-image-cards__card">
+        <img class="s-four-column-image-cards__img" src="assets/15-four-column-image-cards-wireframe.png" alt="Paper wireframes and sticky notes laid out on a desk" loading="lazy">
+        <h3 class="s-four-column-image-cards__card-title">Wireframe and design</h3>
+        <p class="s-four-column-image-cards__card-text">Low-fidelity layouts are tested with your team before any visual polish is added.</p>
+      </li>
+      <li class="s-four-column-image-cards__card">
+        <img class="s-four-column-image-cards__img" src="assets/15-four-column-image-cards-build.png" alt="Developer working with code on dual monitors" loading="lazy">
+        <h3 class="s-four-column-image-cards__card-title">Build and launch</h3>
+        <p class="s-four-column-image-cards__card-text">Pages are developed, tested across devices and published with full tracking set up.</p>
+      </li>
+      <li class="s-four-column-image-cards__card">
+        <img class="s-four-column-image-cards__img" src="assets/15-four-column-image-cards-growth.png" alt="Team celebrating results in front of a growth chart" loading="lazy">
+        <h3 class="s-four-column-image-cards__card-title">Growth review</h3>
+        <p class="s-four-column-image-cards__card-text">Every month we review the data together and agree on the next round of experiments.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="s-four-column-icon-grid section" id="four-column-icon-grid" aria-labelledby="s-four-column-icon-grid-title">
+  <div class="s-four-column-icon-grid__bg" aria-hidden="true">
+    <div class="s-four-column-icon-grid__ill s-four-column-icon-grid__ill--tr">
+      <div class="s-four-column-icon-grid__g1"><div class="s-four-column-icon-grid__g1-b"><img src="assets/illus-rings-orange-1.svg" alt=""></div></div>
+      <div class="s-four-column-icon-grid__g2"><img src="assets/illus-rings-orange-2.svg" alt=""></div>
+    </div>
+    <div class="s-four-column-icon-grid__ill s-four-column-icon-grid__ill--bl">
+      <div class="s-four-column-icon-grid__g3"><div class="s-four-column-icon-grid__g3-b"><img src="assets/illus-waves-amber.svg" alt=""></div></div>
+    </div>
+  </div>
+  <div class="container s-four-column-icon-grid__inner">
+    <div class="s-four-column-icon-grid__head">
+      <span class="s-four-column-icon-grid__eyebrow">Capabilities</span>
+      <h2 class="s-four-column-icon-grid__title" id="s-four-column-icon-grid-title">Everything included in every project</h2>
+      <p class="s-four-column-icon-grid__sub">Eight essentials that come standard, so nothing important gets missed.</p>
+      <span class="s-four-column-icon-grid__divider" aria-hidden="true"></span>
+    </div>
+    <ul class="s-four-column-icon-grid__cards">
+      <li class="s-four-column-icon-grid__card">
+        <img class="s-four-column-icon-grid__icon" src="assets/16-four-column-icon-grid-icon-window.svg" alt="" width="44" height="44">
+        <h3 class="s-four-column-icon-grid__card-title">Responsive layouts</h3>
+        <p class="s-four-column-icon-grid__card-text">Pixel-perfect pages that adapt to phones, tablets and large desktop screens.</p>
+      </li>
+      <li class="s-four-column-icon-grid__card">
+        <img class="s-four-column-icon-grid__icon" src="assets/16-four-column-icon-grid-icon-edit.svg" alt="" width="44" height="44">
+        <h3 class="s-four-column-icon-grid__card-title">Smart forms</h3>
+        <p class="s-four-column-icon-grid__card-text">Short, friendly forms with validation and instant confirmation messages.</p>
+      </li>
+      <li class="s-four-column-icon-grid__card">
+        <img class="s-four-column-icon-grid__icon" src="assets/16-four-column-icon-grid-icon-chart.svg" alt="" width="44" height="44">
+        <h3 class="s-four-column-icon-grid__card-title">Conversion tracking</h3>
+        <p class="s-four-column-icon-grid__card-text">Events, goals and funnels set up correctly from the first visitor, with dashboards that show which pages, sources and campaigns bring in real revenue.</p>
+      </li>
+      <li class="s-four-column-icon-grid__card">
+        <img class="s-four-column-icon-grid__icon" src="assets/16-four-column-icon-grid-icon-globe.svg" alt="" width="44" height="44">
+        <h3 class="s-four-column-icon-grid__card-title">SEO-ready markup</h3>
+        <p class="s-four-column-icon-grid__card-text">Clean structure, fast loading and metadata that search engines understand.</p>
+      </li>
+      <li class="s-four-column-icon-grid__card">
+        <img class="s-four-column-icon-grid__icon" src="assets/16-four-column-icon-grid-icon-flask.svg" alt="" width="44" height="44">
+        <h3 class="s-four-column-icon-grid__card-title">A/B testing</h3>
+        <p class="s-four-column-icon-grid__card-text">Test headlines, images and offers to learn what your audience prefers.</p>
+      </li>
+      <li class="s-four-column-icon-grid__card">
+        <img class="s-four-column-icon-grid__icon" src="assets/16-four-column-icon-grid-icon-link.svg" alt="" width="44" height="44">
+        <h3 class="s-four-column-icon-grid__card-title">CRM integrations</h3>
+        <p class="s-four-column-icon-grid__card-text">Send every lead to your sales tools the moment a form is submitted.</p>
+      </li>
+      <li class="s-four-column-icon-grid__card">
+        <img class="s-four-column-icon-grid__icon" src="assets/16-four-column-icon-grid-icon-eye.svg" alt="" width="44" height="44">
+        <h3 class="s-four-column-icon-grid__card-title">Accessibility checks</h3>
+        <p class="s-four-column-icon-grid__card-text">Color contrast, keyboard navigation and screen reader support are reviewed against WCAG standards, with a clear report and fixes before every launch.</p>
+      </li>
+      <li class="s-four-column-icon-grid__card">
+        <img class="s-four-column-icon-grid__icon" src="assets/16-four-column-icon-grid-icon-gear.svg" alt="" width="44" height="44">
+        <h3 class="s-four-column-icon-grid__card-title">Ongoing optimization</h3>
+        <p class="s-four-column-icon-grid__card-text">Monthly improvements based on real visitor behavior and your goals.</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="s-testimonial-1 section" aria-labelledby="testimonial-1-title">
+  <div class="s-testimonial-1__bg" aria-hidden="true">
+      <div class="s-testimonial-1__illus s-testimonial-1__illus--tl">
+        <span class="s-testimonial-1__p s-testimonial-1__p--dots1"><img src="assets/17-testimonial-1-illus-dots-sky-1.svg" alt=""></span>
+      </div>
+      <div class="s-testimonial-1__illus s-testimonial-1__illus--br">
+        <span class="s-testimonial-1__p s-testimonial-1__p--crosses1"><img src="assets/17-testimonial-1-illus-crosses-mint-1.svg" alt=""></span>
+      </div>
+  </div>
+  <div class="container s-testimonial-1__container">
+      <div class="s-testimonial-1__head">
+        <span class="eyebrow s-testimonial-1__eyebrow">Testimonials</span>
+        <h2 class="s-testimonial-1__title" id="testimonial-1-title">Trusted by teams that care about results</h2>
+        <p class="s-testimonial-1__sub">Hear directly from the leaders who have grown with us.</p>
+        <span class="s-testimonial-1__divider" aria-hidden="true"></span>
+      </div>
+    <div class="s-testimonial-1__cards">
+        <article class="s-testimonial-1__card">
+          <div class="s-testimonial-1__stars" role="img" aria-label="5 out of 5 stars">
+            <img src="assets/17-testimonial-1-star.svg" alt="" width="20" height="20">
+            <img src="assets/17-testimonial-1-star.svg" alt="" width="20" height="20">
+            <img src="assets/17-testimonial-1-star.svg" alt="" width="20" height="20">
+            <img src="assets/17-testimonial-1-star.svg" alt="" width="20" height="20">
+            <img src="assets/17-testimonial-1-star.svg" alt="" width="20" height="20">
+          </div>
+          <p class="s-testimonial-1__quote">Within six weeks of launching the new page our demo requests had doubled. The team understood our audience immediately and delivered something we are proud to send traffic to.</p>
+          <div class="s-testimonial-1__person">
+            <img class="s-testimonial-1__avatar" src="assets/17-testimonial-1-avatar-harsul.png" alt="" width="56" height="56" loading="lazy">
+            <div class="s-testimonial-1__who">
+              <p class="s-testimonial-1__name">Harsul Hisham</p>
+              <p class="s-testimonial-1__role">CEO, Sofbox</p>
+            </div>
+          </div>
+        </article>
+        <article class="s-testimonial-1__card">
+          <div class="s-testimonial-1__stars" role="img" aria-label="5 out of 5 stars">
+            <img src="assets/17-testimonial-1-star.svg" alt="" width="20" height="20">
+            <img src="assets/17-testimonial-1-star.svg" alt="" width="20" height="20">
+            <img src="assets/17-testimonial-1-star.svg" alt="" width="20" height="20">
+            <img src="assets/17-testimonial-1-star.svg" alt="" width="20" height="20">
+            <img src="assets/17-testimonial-1-star.svg" alt="" width="20" height="20">
+          </div>
+          <p class="s-testimonial-1__quote">The process was clear, fast and refreshingly collaborative. Our mobile bookings are up 73% and the analytics dashboards finally show us exactly what is working.</p>
+          <div class="s-testimonial-1__person">
+            <img class="s-testimonial-1__avatar" src="assets/17-testimonial-1-avatar-harsul.png" alt="" width="56" height="56" loading="lazy">
+            <div class="s-testimonial-1__who">
+              <p class="s-testimonial-1__name">Jake Margin</p>
+              <p class="s-testimonial-1__role">Head of Marketing, Brightpath Health</p>
+            </div>
+          </div>
+        </article>
+        <article class="s-testimonial-1__card">
+          <div class="s-testimonial-1__stars" role="img" aria-label="5 out of 5 stars">
+            <img src="assets/17-testimonial-1-star.svg" alt="" width="20" height="20">
+            <img src="assets/17-testimonial-1-star.svg" alt="" width="20" height="20">
+            <img src="assets/17-testimonial-1-star.svg" alt="" width="20" height="20">
+            <img src="assets/17-testimonial-1-star.svg" alt="" width="20" height="20">
+            <img src="assets/17-testimonial-1-star.svg" alt="" width="20" height="20">
+          </div>
+          <p class="s-testimonial-1__quote">Applications grew by 41% across three campaigns. Every recommendation came with data behind it, which made decisions easy for our whole leadership team.</p>
+          <div class="s-testimonial-1__person">
+            <img class="s-testimonial-1__avatar" src="assets/17-testimonial-1-avatar-harsul.png" alt="" width="56" height="56" loading="lazy">
+            <div class="s-testimonial-1__who">
+              <p class="s-testimonial-1__name">Priya Nair</p>
+              <p class="s-testimonial-1__role">Admissions Director, Northfield College</p>
+            </div>
+          </div>
+        </article>
+    </div>
+  </div>
+</section>
+
+<section class="s-testimonial-3 section" aria-labelledby="testimonial-3-title">
+  <div class="s-testimonial-3__bg" aria-hidden="true">
+      <div class="s-testimonial-3__illus s-testimonial-3__illus--tr">
+        <span class="s-testimonial-3__p s-testimonial-3__p--uiwindow1"><img src="assets/18-testimonial-3-illus-uiwindow-amber-1.svg" alt=""></span>
+        <span class="s-testimonial-3__p s-testimonial-3__p--uiwindow2"><img src="assets/18-testimonial-3-illus-uiwindow-amber-2.svg" alt=""></span>
+      </div>
+      <div class="s-testimonial-3__illus s-testimonial-3__illus--bl">
+        <span class="s-testimonial-3__p s-testimonial-3__p--rings1"><img src="assets/18-testimonial-3-illus-rings-teal-1.svg" alt=""></span>
+        <span class="s-testimonial-3__p s-testimonial-3__p--rings2"><img src="assets/18-testimonial-3-illus-rings-teal-2.svg" alt=""></span>
+      </div>
+  </div>
+  <div class="container s-testimonial-3__container">
+      <div class="s-testimonial-3__head">
+        <span class="eyebrow s-testimonial-3__eyebrow">Testimonials</span>
+        <h2 class="s-testimonial-3__title" id="testimonial-3-title">Loved by teams of every size</h2>
+        <p class="s-testimonial-3__sub">Three more stories from clients who saw measurable growth.</p>
+        <span class="s-testimonial-3__divider" aria-hidden="true"></span>
+      </div>
+    <div class="s-testimonial-3__slider" data-slider aria-roledescription="carousel" aria-label="Client testimonials">
+      <div class="s-testimonial-3__viewport">
+        <div class="s-testimonial-3__track" data-track>
+          <article class="s-testimonial-3__card" role="group" aria-roledescription="slide" aria-label="1 of 9">
+            <h3 class="s-testimonial-3__card-title">Fast, clear and effective</h3>
+            <p class="s-testimonial-3__card-text">From kickoff to launch took three weeks, and our qualified leads rose by 62% right away.</p>
+            <img class="s-testimonial-3__avatar" src="assets/18-testimonial-3-avatar-1.png" alt="" width="64" height="64" loading="lazy">
+            <p class="s-testimonial-3__name">Rofel Revent</p>
+            <p class="s-testimonial-3__role">Marketing Lead</p>
+            <p class="s-testimonial-3__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          </article>
+          <article class="s-testimonial-3__card" role="group" aria-roledescription="slide" aria-label="2 of 9">
+            <h3 class="s-testimonial-3__card-title">Exceeded every expectation</h3>
+            <p class="s-testimonial-3__card-text">The page looks beautiful, loads instantly and converts far better than anything we had before.</p>
+            <img class="s-testimonial-3__avatar" src="assets/18-testimonial-3-avatar-2.png" alt="" width="64" height="64" loading="lazy">
+            <p class="s-testimonial-3__name">Jake Margin</p>
+            <p class="s-testimonial-3__role">Head of Marketing</p>
+            <p class="s-testimonial-3__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          </article>
+          <article class="s-testimonial-3__card" role="group" aria-roledescription="slide" aria-label="3 of 9">
+            <h3 class="s-testimonial-3__card-title">A true growth partner</h3>
+            <p class="s-testimonial-3__card-text">They challenge our assumptions in the best way and always bring fresh ideas backed by real data.</p>
+            <img class="s-testimonial-3__avatar" src="assets/18-testimonial-3-avatar-3.png" alt="" width="64" height="64" loading="lazy">
+            <p class="s-testimonial-3__name">Jackson Joy</p>
+            <p class="s-testimonial-3__role">Growth Manager</p>
+            <p class="s-testimonial-3__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          </article>
+          <article class="s-testimonial-3__card" role="group" aria-roledescription="slide" aria-label="4 of 9">
+            <h3 class="s-testimonial-3__card-title">Worth every minute</h3>
+            <p class="s-testimonial-3__card-text">The strategy sessions alone changed how we talk about our product, and sign-ups followed quickly.</p>
+            <img class="s-testimonial-3__avatar" src="assets/18-testimonial-3-avatar-4.png" alt="" width="64" height="64" loading="lazy">
+            <p class="s-testimonial-3__name">Priya Nair</p>
+            <p class="s-testimonial-3__role">Admissions Director</p>
+            <p class="s-testimonial-3__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          </article>
+          <article class="s-testimonial-3__card" role="group" aria-roledescription="slide" aria-label="5 of 9">
+            <h3 class="s-testimonial-3__card-title">Calm, organized, brilliant</h3>
+            <p class="s-testimonial-3__card-text">Clear timelines, honest feedback and zero surprises. Our whole team enjoyed the process.</p>
+            <img class="s-testimonial-3__avatar" src="assets/18-testimonial-3-avatar-5.png" alt="" width="64" height="64" loading="lazy">
+            <p class="s-testimonial-3__name">Daniel Kim</p>
+            <p class="s-testimonial-3__role">Operations Lead</p>
+            <p class="s-testimonial-3__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          </article>
+          <article class="s-testimonial-3__card" role="group" aria-roledescription="slide" aria-label="6 of 9">
+            <h3 class="s-testimonial-3__card-title">Results we could measure</h3>
+            <p class="s-testimonial-3__card-text">Within two months our cost per lead fell by 38% and the sales team noticed better quality.</p>
+            <img class="s-testimonial-3__avatar" src="assets/18-testimonial-3-avatar-3.png" alt="" width="64" height="64" loading="lazy">
+            <p class="s-testimonial-3__name">Amara Okafor</p>
+            <p class="s-testimonial-3__role">Demand Generation</p>
+            <p class="s-testimonial-3__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          </article>
+          <article class="s-testimonial-3__card" role="group" aria-roledescription="slide" aria-label="7 of 9">
+            <h3 class="s-testimonial-3__card-title">They just get it</h3>
+            <p class="s-testimonial-3__card-text">Our audience is niche, yet the copy sounded like us from the very first draft we reviewed.</p>
+            <img class="s-testimonial-3__avatar" src="assets/18-testimonial-3-avatar-6.png" alt="" width="64" height="64" loading="lazy">
+            <p class="s-testimonial-3__name">Liam Carter</p>
+            <p class="s-testimonial-3__role">Founder</p>
+            <p class="s-testimonial-3__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          </article>
+          <article class="s-testimonial-3__card" role="group" aria-roledescription="slide" aria-label="8 of 9">
+            <h3 class="s-testimonial-3__card-title">Fast without cutting corners</h3>
+            <p class="s-testimonial-3__card-text">Weekly demos kept everyone aligned, and the final page passed every accessibility check.</p>
+            <img class="s-testimonial-3__avatar" src="assets/18-testimonial-3-avatar-4.png" alt="" width="64" height="64" loading="lazy">
+            <p class="s-testimonial-3__name">Sofia Marin</p>
+            <p class="s-testimonial-3__role">Product Manager</p>
+            <p class="s-testimonial-3__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          </article>
+          <article class="s-testimonial-3__card" role="group" aria-roledescription="slide" aria-label="9 of 9">
+            <h3 class="s-testimonial-3__card-title">Our best investment this year</h3>
+            <p class="s-testimonial-3__card-text">We now launch campaign pages in days, not weeks, and conversion has never been higher.</p>
+            <img class="s-testimonial-3__avatar" src="assets/18-testimonial-3-avatar-1.png" alt="" width="64" height="64" loading="lazy">
+            <p class="s-testimonial-3__name">Ethan Brooks</p>
+            <p class="s-testimonial-3__role">Marketing Director</p>
+            <p class="s-testimonial-3__stars" aria-label="5 out of 5 stars">&#9733;&#9733;&#9733;&#9733;&#9733;</p>
+          </article>
+        </div>
+      </div>
+      <div class="s-testimonial-3__controls">
+        <button class="s-testimonial-3__arrow s-testimonial-3__arrow--prev" type="button" aria-label="Previous testimonials"><img src="assets/18-testimonial-3-icon-prev.svg" alt="" width="18" height="18"></button>
+        <div class="s-testimonial-3__dots" data-dots>
+          <button class="s-testimonial-3__dot is-active" type="button" aria-label="Go to slide group 1" aria-current="true"></button>
+          <button class="s-testimonial-3__dot" type="button" aria-label="Go to slide group 2"></button>
+          <button class="s-testimonial-3__dot" type="button" aria-label="Go to slide group 3"></button>
+        </div>
+        <button class="s-testimonial-3__arrow s-testimonial-3__arrow--next" type="button" aria-label="Next testimonials"><img src="assets/18-testimonial-3-icon-next.svg" alt="" width="18" height="18"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-testimonial-2 section" aria-labelledby="testimonial-2-title">
+  <div class="s-testimonial-2__bg" aria-hidden="true">
+      <div class="s-testimonial-2__illus s-testimonial-2__illus--tl">
+        <span class="s-testimonial-2__p s-testimonial-2__p--arcs1"><img src="assets/19-testimonial-2-illus-arcs-mint-1.svg" alt=""></span>
+        <span class="s-testimonial-2__p s-testimonial-2__p--arcs2"><img src="assets/19-testimonial-2-illus-arcs-mint-2.svg" alt=""></span>
+      </div>
+      <div class="s-testimonial-2__illus s-testimonial-2__illus--br">
+        <span class="s-testimonial-2__p s-testimonial-2__p--dots1"><img src="assets/19-testimonial-2-illus-dots-violet-1.svg" alt=""></span>
+      </div>
+  </div>
+  <div class="container s-testimonial-2__container">
+      <div class="s-testimonial-2__head">
+        <span class="eyebrow s-testimonial-2__eyebrow">Testimonials</span>
+        <h2 class="s-testimonial-2__title" id="testimonial-2-title">What our clients say about working with us</h2>
+        <p class="s-testimonial-2__sub">Straight from the people who trust us with their most important campaigns.</p>
+        <span class="s-testimonial-2__divider" aria-hidden="true"></span>
+      </div>
+    <figure class="s-testimonial-2__band">
+      <span class="s-testimonial-2__mark" aria-hidden="true">&ldquo;</span>
+      <blockquote class="s-testimonial-2__quote">Our new landing page paid for itself in the first month. The team listened, moved fast and backed every decision with data. It is the best marketing investment we made this year.</blockquote>
+      <figcaption class="s-testimonial-2__by">
+        <span class="s-testimonial-2__by-name">Jake Margin</span>
+        <span class="s-testimonial-2__by-role">&middot; Head of Marketing, Brightpath Health</span>
+      </figcaption>
+      <div class="s-testimonial-2__thumbs">
+        <img class="s-testimonial-2__thumb" src="assets/19-testimonial-2-thumb-1.png" alt="Portrait of a client" width="56" height="56" loading="lazy">
+        <img class="s-testimonial-2__thumb s-testimonial-2__thumb--active" src="assets/19-testimonial-2-thumb-2.png" alt="Portrait of Jake Margin" width="76" height="76" loading="lazy">
+        <img class="s-testimonial-2__thumb" src="assets/19-testimonial-2-thumb-3.png" alt="Portrait of a client" width="56" height="56" loading="lazy">
+      </div>
+    </figure>
+  </div>
+</section>
+
+<section class="s-testimonial-4 section" aria-labelledby="testimonial-4-title">
+  <div class="s-testimonial-4__bg" aria-hidden="true">
+      <div class="s-testimonial-4__illus s-testimonial-4__illus--tr">
+        <span class="s-testimonial-4__p s-testimonial-4__p--blob1"><img src="assets/20-testimonial-4-illus-blob-teal-1.svg" alt=""></span>
+        <span class="s-testimonial-4__p s-testimonial-4__p--blob2"><img src="assets/20-testimonial-4-illus-blob-teal-2.svg" alt=""></span>
+        <span class="s-testimonial-4__p s-testimonial-4__p--blob3"><img src="assets/20-testimonial-4-illus-blob-teal-3.svg" alt=""></span>
+      </div>
+      <div class="s-testimonial-4__illus s-testimonial-4__illus--bl">
+        <span class="s-testimonial-4__p s-testimonial-4__p--uiwindow1"><img src="assets/20-testimonial-4-illus-uiwindow-orange-1.svg" alt=""></span>
+        <span class="s-testimonial-4__p s-testimonial-4__p--uiwindow2"><img src="assets/20-testimonial-4-illus-uiwindow-orange-2.svg" alt=""></span>
+      </div>
+  </div>
+  <div class="container s-testimonial-4__container">
+      <div class="s-testimonial-4__head">
+        <span class="eyebrow s-testimonial-4__eyebrow">Testimonials</span>
+        <h2 class="s-testimonial-4__title" id="testimonial-4-title">Kind words from our partners</h2>
+        <p class="s-testimonial-4__sub">Honest feedback is how we keep getting better.</p>
+        <span class="s-testimonial-4__divider" aria-hidden="true"></span>
+      </div>
+    <div class="s-testimonial-4__cards">
+      <article class="s-testimonial-4__card">
+        <div class="s-testimonial-4__who">
+          <img class="s-testimonial-4__avatar" src="assets/20-testimonial-4-avatar-1.png" alt="" width="72" height="72" loading="lazy">
+          <div class="s-testimonial-4__id">
+            <p class="s-testimonial-4__name">Rock Rapson</p>
+            <p class="s-testimonial-4__role">Manager</p>
+          </div>
+        </div>
+        <p class="s-testimonial-4__text">It is a long established fact that a reader will be distracted by the readable content of a page when looking at its layout. Working with this team felt effortless, and the results speak for themselves across every campaign we ran.</p>
+        <div class="s-testimonial-4__foot"><span class="s-testimonial-4__badge" aria-hidden="true">&rdquo;</span></div>
+      </article>
+      <article class="s-testimonial-4__card">
+        <div class="s-testimonial-4__who">
+          <img class="s-testimonial-4__avatar" src="assets/20-testimonial-4-avatar-2.png" alt="" width="72" height="72" loading="lazy">
+          <div class="s-testimonial-4__id">
+            <p class="s-testimonial-4__name">Anita Rao</p>
+            <p class="s-testimonial-4__role">Director</p>
+          </div>
+        </div>
+        <p class="s-testimonial-4__text">The point of a great partner is that they care about outcomes as much as you do. Our new page is clearer, faster and far more persuasive, and our sales team notices the difference in lead quality.</p>
+        <div class="s-testimonial-4__foot"><span class="s-testimonial-4__badge" aria-hidden="true">&rdquo;</span></div>
+      </article>
+      <article class="s-testimonial-4__card">
+        <div class="s-testimonial-4__who">
+          <img class="s-testimonial-4__avatar" src="assets/20-testimonial-4-avatar-3.png" alt="" width="72" height="72" loading="lazy">
+          <div class="s-testimonial-4__id">
+            <p class="s-testimonial-4__name">Marisol Vega</p>
+            <p class="s-testimonial-4__role">Creative Director</p>
+          </div>
+        </div>
+        <p class="s-testimonial-4__text">Our campaign pages now feel like one connected story. Visitors stay longer, scroll further and fill in the form with far more confidence than before.</p>
+        <div class="s-testimonial-4__foot"><span class="s-testimonial-4__badge" aria-hidden="true">&rdquo;</span></div>
+      </article>
+      <article class="s-testimonial-4__card">
+        <div class="s-testimonial-4__who">
+          <img class="s-testimonial-4__avatar" src="assets/20-testimonial-4-avatar-4.png" alt="" width="72" height="72" loading="lazy">
+          <div class="s-testimonial-4__id">
+            <p class="s-testimonial-4__name">Kenji Watanabe</p>
+            <p class="s-testimonial-4__role">Head of Growth</p>
+          </div>
+        </div>
+        <p class="s-testimonial-4__text">Every recommendation came with data and a clear next step. We shipped three new pages in a month and doubled our webinar registrations.</p>
+        <div class="s-testimonial-4__foot"><span class="s-testimonial-4__badge" aria-hidden="true">&rdquo;</span></div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="s-thank-you section" aria-labelledby="thank-you-title">
+  <img class="s-thank-you__wave" src="assets/21-thank-you-bg-waves.svg" alt="">
+  <div class="container s-thank-you__container">
+    <span class="s-thank-you__badge" aria-hidden="true"><img src="assets/21-thank-you-icon-check.svg" alt="" width="32" height="32"></span>
+    <h2 class="s-thank-you__title" id="thank-you-title">Thank you for downloading!</h2>
+    <p class="s-thank-you__text">Your free guide is on its way to your inbox and should arrive within a few minutes. While you wait, explore our latest articles or book a free strategy call to put the ideas into practice.</p>
+    <div class="s-thank-you__actions">
+      <a class="btn s-thank-you__btn s-thank-you__btn--dark" href="#">Read our latest articles</a>
+      <a class="btn s-thank-you__btn s-thank-you__btn--light" href="#">Book a free call</a>
+    </div>
+  </div>
+</section>
+
+<section class="s-animated-counter section" aria-labelledby="animated-counter-title">
+  <div class="s-animated-counter__bg" aria-hidden="true">
+    <img class="s-animated-counter__photo" src="assets/22-animated-counter-bg.png" alt="">
+    <div class="s-animated-counter__overlay"></div>
+      <div class="s-animated-counter__illus s-animated-counter__illus--tr">
+        <span class="s-animated-counter__p s-animated-counter__p--crosses1"><img src="assets/22-animated-counter-illus-crosses-teal-1.svg" alt=""></span>
+      </div>
+      <div class="s-animated-counter__illus s-animated-counter__illus--bl">
+        <span class="s-animated-counter__p s-animated-counter__p--blob1"><img src="assets/22-animated-counter-illus-blob-white-1.svg" alt=""></span>
+        <span class="s-animated-counter__p s-animated-counter__p--blob2"><img src="assets/22-animated-counter-illus-blob-white-2.svg" alt=""></span>
+        <span class="s-animated-counter__p s-animated-counter__p--blob3"><img src="assets/22-animated-counter-illus-blob-white-3.svg" alt=""></span>
+      </div>
+  </div>
+  <div class="container s-animated-counter__container">
+    <h2 class="s-animated-counter__title" id="animated-counter-title">Numbers that speak for themselves</h2>
+    <div class="s-animated-counter__stats">
+      <div class="s-animated-counter__group">
+          <div class="s-animated-counter__stat">
+            <img class="s-animated-counter__icon" src="assets/22-animated-counter-icon-chart.svg" alt="" width="48" height="48">
+            <p class="s-animated-counter__num" data-count="350" data-suffix="+">350+</p>
+            <p class="s-animated-counter__label">Projects delivered</p>
+          </div>
+          <div class="s-animated-counter__stat">
+            <img class="s-animated-counter__icon" src="assets/22-animated-counter-icon-users.svg" alt="" width="48" height="48">
+            <p class="s-animated-counter__num" data-count="200" data-suffix="+">200+</p>
+            <p class="s-animated-counter__label">Happy clients</p>
+          </div>
+      </div>
+      <div class="s-animated-counter__group">
+          <div class="s-animated-counter__stat">
+            <img class="s-animated-counter__icon" src="assets/22-animated-counter-icon-thumb.svg" alt="" width="48" height="48">
+            <p class="s-animated-counter__num" data-count="980" data-suffix="">980</p>
+            <p class="s-animated-counter__label">Positive reviews</p>
+          </div>
+          <div class="s-animated-counter__stat">
+            <img class="s-animated-counter__icon" src="assets/22-animated-counter-icon-award.svg" alt="" width="48" height="48">
+            <p class="s-animated-counter__num" data-count="24" data-suffix="">24</p>
+            <p class="s-animated-counter__label">Industry awards</p>
+          </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-logo-section-2 section" aria-labelledby="logo-section-2-title">
+  <div class="s-logo-section-2__bg" aria-hidden="true">
+      <div class="s-logo-section-2__illus s-logo-section-2__illus--tl">
+        <span class="s-logo-section-2__p s-logo-section-2__p--rings1"><img src="assets/23-logo-section-2-illus-rings-sky-1.svg" alt=""></span>
+        <span class="s-logo-section-2__p s-logo-section-2__p--rings2"><img src="assets/23-logo-section-2-illus-rings-sky-2.svg" alt=""></span>
+      </div>
+      <div class="s-logo-section-2__illus s-logo-section-2__illus--br">
+        <span class="s-logo-section-2__p s-logo-section-2__p--waves1"><img src="assets/23-logo-section-2-illus-waves-mint-1.svg" alt=""></span>
+      </div>
+  </div>
+  <div class="container s-logo-section-2__container">
+      <div class="s-logo-section-2__head">
+        <span class="eyebrow s-logo-section-2__eyebrow">Backed by the best</span>
+        <h2 class="s-logo-section-2__title" id="logo-section-2-title">Brands that have grown with us</h2>
+        <p class="s-logo-section-2__sub">From independent makers to established marketplaces, here are some of the teams we support.</p>
+        <span class="s-logo-section-2__divider" aria-hidden="true"></span>
+      </div>
+    <div class="s-logo-section-2__carousel" data-logo-carousel aria-roledescription="carousel" aria-label="Backed by the best">
+      <div class="s-logo-section-2__row">
+        <ul class="s-logo-section-2__track" data-track>
+          <li class="s-logo-section-2__slot"><img src="assets/23-logo-section-2-logo-skyforge.svg" alt="Skyforge" width="130.034" height="32" loading="lazy"></li>
+          <li class="s-logo-section-2__slot"><img src="assets/23-logo-section-2-logo-cobalt-co.svg" alt="Cobalt &amp; Co" width="153.154" height="32" loading="lazy"></li>
+          <li class="s-logo-section-2__slot"><img src="assets/23-logo-section-2-logo-meridian.svg" alt="Meridian" width="123.7" height="32" loading="lazy"></li>
+          <li class="s-logo-section-2__slot"><img src="assets/23-logo-section-2-logo-aurora-bay.svg" alt="Aurora Bay" width="151.689" height="32" loading="lazy"></li>
+          <li class="s-logo-section-2__slot"><img src="assets/23-logo-section-2-logo-tidewater.svg" alt="Tidewater" width="140.041" height="32" loading="lazy"></li>
+          <li class="s-logo-section-2__slot"><img src="assets/23-logo-section-2-logo-vantage.svg" alt="Vantage" width="121.289" height="32" loading="lazy"></li>
+          <li class="s-logo-section-2__slot"><img src="assets/23-logo-section-2-logo-kestrel.svg" alt="Kestrel" width="108.882" height="32" loading="lazy"></li>
+          <li class="s-logo-section-2__slot"><img src="assets/23-logo-section-2-logo-solace.svg" alt="Solace" width="101.934" height="32" loading="lazy"></li>
+          <li class="s-logo-section-2__slot"><img src="assets/23-logo-section-2-logo-ironwood.svg" alt="Ironwood" width="131.251" height="32" loading="lazy"></li>
+          <li class="s-logo-section-2__slot"><img src="assets/23-logo-section-2-logo-maple-studio.svg" alt="Maple Studio" width="168.047" height="32" loading="lazy"></li>
+        </ul>
+      </div>
+      <div class="s-logo-section-2__arrows">
+        <button class="s-logo-section-2__arrow" type="button" data-prev aria-label="Previous logos"><img src="assets/23-logo-section-2-icon-left.svg" alt="" width="20" height="20"></button>
+        <button class="s-logo-section-2__arrow" type="button" data-next aria-label="Next logos"><img src="assets/23-logo-section-2-icon-right.svg" alt="" width="20" height="20"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-logo-section-1 section" aria-labelledby="logo-section-1-title">
+  <div class="s-logo-section-1__bg" aria-hidden="true">
+      <div class="s-logo-section-1__illus s-logo-section-1__illus--tr">
+        <span class="s-logo-section-1__p s-logo-section-1__p--dots1"><img src="assets/24-logo-section-1-illus-dots-amber-1.svg" alt=""></span>
+      </div>
+      <div class="s-logo-section-1__illus s-logo-section-1__illus--bl">
+        <span class="s-logo-section-1__p s-logo-section-1__p--crosses1"><img src="assets/24-logo-section-1-illus-crosses-teal-1.svg" alt=""></span>
+      </div>
+  </div>
+  <div class="container s-logo-section-1__container">
+      <div class="s-logo-section-1__head">
+        <span class="eyebrow s-logo-section-1__eyebrow">Trusted partners</span>
+        <h2 class="s-logo-section-1__title" id="logo-section-1-title">Companies that trust us with their growth</h2>
+        <p class="s-logo-section-1__sub">A selection of the organizations we have worked alongside over the past decade.</p>
+        <span class="s-logo-section-1__divider" aria-hidden="true"></span>
+      </div>
+    <div class="s-logo-section-1__carousel" data-logo-carousel aria-roledescription="carousel" aria-label="Trusted partners">
+      <div class="s-logo-section-1__row">
+        <ul class="s-logo-section-1__track" data-track>
+          <li class="s-logo-section-1__slot"><img src="assets/24-logo-section-1-logo-lumen-labs.svg" alt="Lumen Labs" width="157.263" height="32" loading="lazy"></li>
+          <li class="s-logo-section-1__slot"><img src="assets/24-logo-section-1-logo-brightpath.svg" alt="Brightpath" width="145.059" height="32" loading="lazy"></li>
+          <li class="s-logo-section-1__slot"><img src="assets/24-logo-section-1-logo-fieldstone.svg" alt="Fieldstone" width="143.413" height="32" loading="lazy"></li>
+          <li class="s-logo-section-1__slot"><img src="assets/24-logo-section-1-logo-softbox.svg" alt="Softbox" width="115.43" height="32" loading="lazy"></li>
+          <li class="s-logo-section-1__slot"><img src="assets/24-logo-section-1-logo-northfield.svg" alt="Northfield" width="139.044" height="32" loading="lazy"></li>
+          <li class="s-logo-section-1__slot"><img src="assets/24-logo-section-1-logo-harborline.svg" alt="Harborline" width="145.137" height="32" loading="lazy"></li>
+          <li class="s-logo-section-1__slot"><img src="assets/24-logo-section-1-logo-quillbase.svg" alt="Quillbase" width="129.908" height="32" loading="lazy"></li>
+          <li class="s-logo-section-1__slot"><img src="assets/24-logo-section-1-logo-evergreen.svg" alt="Evergreen" width="137.363" height="32" loading="lazy"></li>
+          <li class="s-logo-section-1__slot"><img src="assets/24-logo-section-1-logo-pinecrest.svg" alt="Pinecrest" width="135.058" height="32" loading="lazy"></li>
+          <li class="s-logo-section-1__slot"><img src="assets/24-logo-section-1-logo-orbitly.svg" alt="Orbitly" width="108.789" height="32" loading="lazy"></li>
+        </ul>
+      </div>
+      <div class="s-logo-section-1__arrows">
+        <button class="s-logo-section-1__arrow" type="button" data-prev aria-label="Previous logos"><img src="assets/24-logo-section-1-icon-left.svg" alt="" width="20" height="20"></button>
+        <button class="s-logo-section-1__arrow" type="button" data-next aria-label="Next logos"><img src="assets/24-logo-section-1-icon-right.svg" alt="" width="20" height="20"></button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-faq-1 section" id="faq-1">
+  <div class="s-faq-1__bg" aria-hidden="true">
+    <div class="s-faq-1__illus s-faq-1__illus--tl">
+      <span class="s-faq-1__g s-faq-1__g--uiwindowa"><img src="assets/illus-uiwindow-mint-a.svg" alt=""></span>
+      <span class="s-faq-1__g s-faq-1__g--uiwindowb"><img src="assets/illus-uiwindow-mint-b.svg" alt=""></span>
+    </div>
+    <div class="s-faq-1__illus s-faq-1__illus--br">
+      <span class="s-faq-1__g s-faq-1__g--ringsa"><img src="assets/illus-rings-violet-a.svg" alt=""></span>
+      <span class="s-faq-1__g s-faq-1__g--ringsb"><img src="assets/illus-rings-violet-b.svg" alt=""></span>
+    </div>
+  </div>
+  <div class="s-faq-1__container container">
+    <div class="s-faq-1__head">
+      <span class="s-faq-1__eyebrow">FAQ</span>
+      <h2 class="s-faq-1__title">Frequently asked questions</h2>
+      <p class="s-faq-1__sub">Quick answers to the questions we hear most often from new clients.</p>
+      <span class="s-faq-1__divider"></span>
+    </div>
+    <div class="s-faq-1__list">
+      <div class="s-faq-1__item is-open">
+        <h3 class="s-faq-1__q">
+          <button class="s-faq-1__btn" type="button" aria-expanded="true" aria-controls="s-faq-1-a0" id="s-faq-1-q0">
+            <span class="s-faq-1__icon">
+              <img class="s-faq-1__icon-minus" src="assets/25-faq-1-icon-minus.svg" alt="">
+              <img class="s-faq-1__icon-plus" src="assets/25-faq-1-icon-plus.svg" alt="">
+            </span>
+            <span class="s-faq-1__qtext">How long does it take to launch a new landing page?</span>
+          </button>
+        </h3>
+        <div class="s-faq-1__answer" id="s-faq-1-a0" role="region" aria-labelledby="s-faq-1-q0">
+          <span class="s-faq-1__bar"></span>
+          <p class="s-faq-1__atext">Most projects launch within three to four weeks, depending on how quickly we receive content and approvals. Simple campaign pages can go live in as little as ten days.</p>
+        </div>
+      </div>
+      <div class="s-faq-1__item">
+        <h3 class="s-faq-1__q">
+          <button class="s-faq-1__btn" type="button" aria-expanded="false" aria-controls="s-faq-1-a1" id="s-faq-1-q1">
+            <span class="s-faq-1__icon">
+              <img class="s-faq-1__icon-minus" src="assets/25-faq-1-icon-minus.svg" alt="">
+              <img class="s-faq-1__icon-plus" src="assets/25-faq-1-icon-plus.svg" alt="">
+            </span>
+            <span class="s-faq-1__qtext">What is included in the monthly support plan?</span>
+          </button>
+        </h3>
+        <div class="s-faq-1__answer" id="s-faq-1-a1" role="region" aria-labelledby="s-faq-1-q1" hidden>
+          <span class="s-faq-1__bar"></span>
+          <p class="s-faq-1__atext">Our monthly plan covers hosting, security updates, performance monitoring and a set number of edit hours so your pages stay fast, accurate and up to date.</p>
+        </div>
+      </div>
+      <div class="s-faq-1__item">
+        <h3 class="s-faq-1__q">
+          <button class="s-faq-1__btn" type="button" aria-expanded="false" aria-controls="s-faq-1-a2" id="s-faq-1-q2">
+            <span class="s-faq-1__icon">
+              <img class="s-faq-1__icon-minus" src="assets/25-faq-1-icon-minus.svg" alt="">
+              <img class="s-faq-1__icon-plus" src="assets/25-faq-1-icon-plus.svg" alt="">
+            </span>
+            <span class="s-faq-1__qtext">Can you integrate with our CRM and email tools?</span>
+          </button>
+        </h3>
+        <div class="s-faq-1__answer" id="s-faq-1-a2" role="region" aria-labelledby="s-faq-1-q2" hidden>
+          <span class="s-faq-1__bar"></span>
+          <p class="s-faq-1__atext">Yes. We connect forms and tracking to HubSpot, Salesforce, Mailchimp and most other popular CRM and email platforms so every lead lands where your team already works.</p>
+        </div>
+      </div>
+      <div class="s-faq-1__item">
+        <h3 class="s-faq-1__q">
+          <button class="s-faq-1__btn" type="button" aria-expanded="false" aria-controls="s-faq-1-a3" id="s-faq-1-q3">
+            <span class="s-faq-1__icon">
+              <img class="s-faq-1__icon-minus" src="assets/25-faq-1-icon-minus.svg" alt="">
+              <img class="s-faq-1__icon-plus" src="assets/25-faq-1-icon-plus.svg" alt="">
+            </span>
+            <span class="s-faq-1__qtext">Do you offer copywriting as well as design?</span>
+          </button>
+        </h3>
+        <div class="s-faq-1__answer" id="s-faq-1-a3" role="region" aria-labelledby="s-faq-1-q3" hidden>
+          <span class="s-faq-1__bar"></span>
+          <p class="s-faq-1__atext">We do. Our writers work alongside the designers so the message, layout and call to action are planned together from the first draft.</p>
+        </div>
+      </div>
+      <div class="s-faq-1__item">
+        <h3 class="s-faq-1__q">
+          <button class="s-faq-1__btn" type="button" aria-expanded="false" aria-controls="s-faq-1-a4" id="s-faq-1-q4">
+            <span class="s-faq-1__icon">
+              <img class="s-faq-1__icon-minus" src="assets/25-faq-1-icon-minus.svg" alt="">
+              <img class="s-faq-1__icon-plus" src="assets/25-faq-1-icon-plus.svg" alt="">
+            </span>
+            <span class="s-faq-1__qtext">How do you measure the success of a page?</span>
+          </button>
+        </h3>
+        <div class="s-faq-1__answer" id="s-faq-1-a4" role="region" aria-labelledby="s-faq-1-q4" hidden>
+          <span class="s-faq-1__bar"></span>
+          <p class="s-faq-1__atext">We agree on goals before launch, such as form submissions or booked calls, and then track conversion rate, traffic quality and cost per lead in a shared dashboard.</p>
+        </div>
+      </div>
+      <div class="s-faq-1__item">
+        <h3 class="s-faq-1__q">
+          <button class="s-faq-1__btn" type="button" aria-expanded="false" aria-controls="s-faq-1-a5" id="s-faq-1-q5">
+            <span class="s-faq-1__icon">
+              <img class="s-faq-1__icon-minus" src="assets/25-faq-1-icon-minus.svg" alt="">
+              <img class="s-faq-1__icon-plus" src="assets/25-faq-1-icon-plus.svg" alt="">
+            </span>
+            <span class="s-faq-1__qtext">What happens if we are not satisfied with the results?</span>
+          </button>
+        </h3>
+        <div class="s-faq-1__answer" id="s-faq-1-a5" role="region" aria-labelledby="s-faq-1-q5" hidden>
+          <span class="s-faq-1__bar"></span>
+          <p class="s-faq-1__atext">We review the data together and run focused improvements at no extra cost during the first ninety days. If a page still misses the agreed goals, we will make it right.</p>
+        </div>
+      </div>
+      <div class="s-faq-1__item">
+        <h3 class="s-faq-1__q">
+          <button class="s-faq-1__btn" type="button" aria-expanded="false" aria-controls="s-faq-1-a6" id="s-faq-1-q6">
+            <span class="s-faq-1__icon">
+              <img class="s-faq-1__icon-minus" src="assets/25-faq-1-icon-minus.svg" alt="">
+              <img class="s-faq-1__icon-plus" src="assets/25-faq-1-icon-plus.svg" alt="">
+            </span>
+            <span class="s-faq-1__qtext">Can we edit the pages ourselves after launch?</span>
+          </button>
+        </h3>
+        <div class="s-faq-1__answer" id="s-faq-1-a6" role="region" aria-labelledby="s-faq-1-q6" hidden>
+          <span class="s-faq-1__bar"></span>
+          <p class="s-faq-1__atext">Absolutely. Every page is built so your team can update text, images and forms without a developer, and we provide a short training session at handover.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-faq-2 section" id="faq-2">
+  <div class="s-faq-2__bg" aria-hidden="true">
+    <div class="s-faq-2__illus s-faq-2__illus--tr">
+      <span class="s-faq-2__g s-faq-2__g--arcsa"><img src="assets/illus-arcs-teal-a.svg" alt=""></span>
+      <span class="s-faq-2__g s-faq-2__g--arcsb"><img src="assets/illus-arcs-teal-b.svg" alt=""></span>
+    </div>
+    <div class="s-faq-2__illus s-faq-2__illus--bl">
+      <span class="s-faq-2__g s-faq-2__g--dots"><img src="assets/illus-dots-orange.svg" alt=""></span>
+    </div>
+  </div>
+  <div class="s-faq-2__container container">
+    <div class="s-faq-2__head">
+      <span class="s-faq-2__eyebrow">FAQ</span>
+      <h2 class="s-faq-2__title">Answers to common questions</h2>
+      <p class="s-faq-2__sub">Everything you need to know about working with us, in one place.</p>
+      <span class="s-faq-2__divider"></span>
+    </div>
+    <div class="s-faq-2__columns">
+      <div class="s-faq-2__col">
+        <article class="s-faq-2__card">
+          <div class="s-faq-2__qrow">
+            <img class="s-faq-2__help" src="assets/26-faq-2-icon-help.svg" alt="" width="26" height="26">
+            <h3 class="s-faq-2__q">Who owns the pages after launch?</h3>
+          </div>
+          <p class="s-faq-2__a">You do. Every page, asset and line of code is transferred to your team at the end of the project.</p>
+        </article>
+        <article class="s-faq-2__card">
+          <div class="s-faq-2__qrow">
+            <img class="s-faq-2__help" src="assets/26-faq-2-icon-help.svg" alt="" width="26" height="26">
+            <h3 class="s-faq-2__q">How do you price your services?</h3>
+          </div>
+          <p class="s-faq-2__a">We offer fixed-price projects and monthly plans, so you always know what to expect before work begins.</p>
+        </article>
+        <article class="s-faq-2__card">
+          <div class="s-faq-2__qrow">
+            <img class="s-faq-2__help" src="assets/26-faq-2-icon-help.svg" alt="" width="26" height="26">
+            <h3 class="s-faq-2__q">Do you work with small businesses?</h3>
+          </div>
+          <p class="s-faq-2__a">Absolutely. Our packages scale from solo founders to enterprise marketing teams with multiple brands.</p>
+        </article>
+      </div>
+      <div class="s-faq-2__col">
+        <article class="s-faq-2__card">
+          <div class="s-faq-2__qrow">
+            <img class="s-faq-2__help" src="assets/26-faq-2-icon-help.svg" alt="" width="26" height="26">
+            <h3 class="s-faq-2__q">Can you improve our existing pages?</h3>
+          </div>
+          <p class="s-faq-2__a">Yes. We start with a free audit and recommend focused changes that deliver quick improvements.</p>
+        </article>
+        <article class="s-faq-2__card">
+          <div class="s-faq-2__qrow">
+            <img class="s-faq-2__help" src="assets/26-faq-2-icon-help.svg" alt="" width="26" height="26">
+            <h3 class="s-faq-2__q">What tools do you use?</h3>
+          </div>
+          <p class="s-faq-2__a">We design in Figma, build on a fast modern stack and connect to the analytics and CRM tools you already use.</p>
+        </article>
+        <article class="s-faq-2__card">
+          <div class="s-faq-2__qrow">
+            <img class="s-faq-2__help" src="assets/26-faq-2-icon-help.svg" alt="" width="26" height="26">
+            <h3 class="s-faq-2__q">How do we get started?</h3>
+          </div>
+          <p class="s-faq-2__a">Book a short call, share your goals and we will send a clear proposal and timeline within two days.</p>
+        </article>
+      </div>
+    </div>
+    <div class="s-faq-2__contact">
+      <p class="s-faq-2__contact-text">For more questions, please contact</p>
+      <a class="s-faq-2__contact-mail" href="mailto:support@inboundagency.com">support@inboundagency.com</a>
+    </div>
+  </div>
+</section>
+
+<section class="s-faq-3 section" id="faq-3">
+  <div class="s-faq-3__bg" aria-hidden="true">
+    <div class="s-faq-3__illus s-faq-3__illus--tl">
+      <span class="s-faq-3__g s-faq-3__g--bloba"><img src="assets/illus-blob-violet-a.svg" alt=""></span>
+      <span class="s-faq-3__g s-faq-3__g--blobb"><img src="assets/illus-blob-violet-b.svg" alt=""></span>
+      <span class="s-faq-3__g s-faq-3__g--blobc"><img src="assets/illus-blob-violet-c.svg" alt=""></span>
+    </div>
+    <div class="s-faq-3__illus s-faq-3__illus--br">
+      <span class="s-faq-3__g s-faq-3__g--uiwindowa"><img src="assets/illus-uiwindow-sky-a.svg" alt=""></span>
+      <span class="s-faq-3__g s-faq-3__g--uiwindowb"><img src="assets/illus-uiwindow-sky-b.svg" alt=""></span>
+    </div>
+  </div>
+  <div class="s-faq-3__container container">
+    <div class="s-faq-3__head">
+      <span class="s-faq-3__eyebrow">FAQ</span>
+      <h2 class="s-faq-3__title">Still have questions?</h2>
+      <p class="s-faq-3__sub">Open any question to see our answer, or reach out and we will gladly help.</p>
+      <span class="s-faq-3__divider"></span>
+    </div>
+    <div class="s-faq-3__wrap">
+      <div class="s-faq-3__accordion">
+        <div class="s-faq-3__item is-open">
+          <h3 class="s-faq-3__q">
+            <button class="s-faq-3__btn" type="button" aria-expanded="true" aria-controls="s-faq-3-a0" id="s-faq-3-q0">
+              <span class="s-faq-3__toggle">
+                <img class="s-faq-3__up" src="assets/27-faq-3-icon-up.svg" alt="" width="20" height="20">
+                <img class="s-faq-3__down" src="assets/27-faq-3-icon-down.svg" alt="" width="20" height="20">
+              </span>
+              <span class="s-faq-3__qtext">What is the best way to start?</span>
+            </button>
+          </h3>
+          <div class="s-faq-3__answer" id="s-faq-3-a0" role="region" aria-labelledby="s-faq-3-q0">
+            <p class="s-faq-3__atext">Book a free strategy call. We will review your goals, current pages and audience, then suggest a clear first step with timelines and costs.</p>
+          </div>
+        </div>
+        <div class="s-faq-3__item">
+          <h3 class="s-faq-3__q">
+            <button class="s-faq-3__btn" type="button" aria-expanded="false" aria-controls="s-faq-3-a1" id="s-faq-3-q1">
+              <span class="s-faq-3__toggle">
+                <img class="s-faq-3__up" src="assets/27-faq-3-icon-up.svg" alt="" width="20" height="20">
+                <img class="s-faq-3__down" src="assets/27-faq-3-icon-down.svg" alt="" width="20" height="20">
+              </span>
+              <span class="s-faq-3__qtext">How do you handle revisions?</span>
+            </button>
+          </h3>
+          <div class="s-faq-3__answer" id="s-faq-3-a1" role="region" aria-labelledby="s-faq-3-q1" hidden>
+            <p class="s-faq-3__atext">Every project includes two full revision rounds. Share your feedback in one place and we will turn it around within a few working days.</p>
+          </div>
+        </div>
+        <div class="s-faq-3__item">
+          <h3 class="s-faq-3__q">
+            <button class="s-faq-3__btn" type="button" aria-expanded="false" aria-controls="s-faq-3-a2" id="s-faq-3-q2">
+              <span class="s-faq-3__toggle">
+                <img class="s-faq-3__up" src="assets/27-faq-3-icon-up.svg" alt="" width="20" height="20">
+                <img class="s-faq-3__down" src="assets/27-faq-3-icon-down.svg" alt="" width="20" height="20">
+              </span>
+              <span class="s-faq-3__qtext">Is hosting included in the price?</span>
+            </button>
+          </h3>
+          <div class="s-faq-3__answer" id="s-faq-3-a2" role="region" aria-labelledby="s-faq-3-q2" hidden>
+            <p class="s-faq-3__atext">Hosting is included for the first year on every project, with fast servers, SSL and daily backups managed by our team.</p>
+          </div>
+        </div>
+        <div class="s-faq-3__item">
+          <h3 class="s-faq-3__q">
+            <button class="s-faq-3__btn" type="button" aria-expanded="false" aria-controls="s-faq-3-a3" id="s-faq-3-q3">
+              <span class="s-faq-3__toggle">
+                <img class="s-faq-3__up" src="assets/27-faq-3-icon-up.svg" alt="" width="20" height="20">
+                <img class="s-faq-3__down" src="assets/27-faq-3-icon-down.svg" alt="" width="20" height="20">
+              </span>
+              <span class="s-faq-3__qtext">Do you provide training for our team?</span>
+            </button>
+          </h3>
+          <div class="s-faq-3__answer" id="s-faq-3-a3" role="region" aria-labelledby="s-faq-3-q3" hidden>
+            <p class="s-faq-3__atext">Yes. We run a live walkthrough at handover and share short video guides so your team can manage the pages with confidence.</p>
+          </div>
+        </div>
+      </div>
+      <div class="s-faq-3__media">
+        <img src="assets/27-faq-3-support.png" alt="A smiling support specialist wearing a headset helps a colleague at a laptop" loading="lazy">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-cta-3 section" id="cta-3">
+  <div class="s-cta-3__bg" aria-hidden="true">
+    <div class="s-cta-3__illus s-cta-3__illus--tr">
+      <span class="s-cta-3__g s-cta-3__g--waves"><img src="assets/illus-waves-teal.svg" alt=""></span>
+    </div>
+    <div class="s-cta-3__illus s-cta-3__illus--bl">
+      <span class="s-cta-3__g s-cta-3__g--arcsa"><img src="assets/illus-arcs-white-a.svg" alt=""></span>
+      <span class="s-cta-3__g s-cta-3__g--arcsb"><img src="assets/illus-arcs-white-b.svg" alt=""></span>
+    </div>
+  </div>
+  <div class="s-cta-3__container container">
+    <h2 class="s-cta-3__title">Let us build something your customers will love</h2>
+    <p class="s-cta-3__text">Share a few details about your project and receive a tailored proposal, timeline and fixed quote within two business days. No obligation, just clear next steps.</p>
+    <a class="s-cta-3__btn btn" href="#contact">Get a free proposal</a>
+  </div>
+</section>
+
+<section class="s-gallery section" id="gallery">
+  <div class="s-gallery__bg" aria-hidden="true">
+    <div class="s-gallery__illus s-gallery__illus--tl">
+      <span class="s-gallery__g s-gallery__g--crosses"><img src="assets/illus-crosses-sky.svg" alt=""></span>
+    </div>
+    <div class="s-gallery__illus s-gallery__illus--br">
+      <span class="s-gallery__g s-gallery__g--bloba"><img src="assets/illus-blob-mint-a.svg" alt=""></span>
+      <span class="s-gallery__g s-gallery__g--blobb"><img src="assets/illus-blob-mint-b.svg" alt=""></span>
+      <span class="s-gallery__g s-gallery__g--blobc"><img src="assets/illus-blob-mint-c.svg" alt=""></span>
+    </div>
+  </div>
+  <div class="s-gallery__container container">
+    <div class="s-gallery__head">
+      <span class="s-gallery__eyebrow">Our gallery</span>
+      <h2 class="s-gallery__title">A closer look at our recent work and workshops</h2>
+      <p class="s-gallery__sub">From strategy sessions to launch day, here are a few moments behind the pages we build for clients.</p>
+      <span class="s-gallery__divider"></span>
+    </div>
+      <div class="s-gallery__row">
+        <figure class="s-gallery__item"><img src="assets/29-gallery-laptop.png" alt="Laptop showing a clean website design on a wooden desk" loading="lazy"></figure>
+        <figure class="s-gallery__item"><img src="assets/29-gallery-workshop.png" alt="Team brainstorming with sticky notes on a glass wall" loading="lazy"></figure>
+        <figure class="s-gallery__item"><img src="assets/29-gallery-conference.png" alt="Speaker presenting to a large conference audience" loading="lazy"></figure>
+      </div>
+      <div class="s-gallery__row">
+        <figure class="s-gallery__item"><img src="assets/29-gallery-sketch.png" alt="Hand sketching a website wireframe on paper next to a tablet" loading="lazy"></figure>
+        <figure class="s-gallery__item"><img src="assets/29-gallery-analytics.png" alt="Analytics dashboard with charts on a monitor" loading="lazy"></figure>
+        <figure class="s-gallery__item"><img src="assets/29-gallery-meeting.png" alt="Two colleagues shaking hands across a meeting table" loading="lazy"></figure>
+      </div>
+      <div class="s-gallery__row">
+        <figure class="s-gallery__item"><img src="assets/29-gallery-studio.png" alt="Presenter speaking in front of a camera in a studio" loading="lazy"></figure>
+        <figure class="s-gallery__item"><img src="assets/29-gallery-cowork.png" alt="People working at a long table in a bright coworking space" loading="lazy"></figure>
+        <figure class="s-gallery__item"><img src="assets/29-gallery-office.png" alt="Modern glass office building against a blue sky" loading="lazy"></figure>
+      </div>
+  </div>
+</section>
+
+<section class="s-gallery-v2 section" id="gallery-v2">
+  <div class="s-gallery-v2__bg" aria-hidden="true">
+    <div class="s-gallery-v2__illus s-gallery-v2__illus--tr">
+      <span class="s-gallery-v2__g s-gallery-v2__g--ringsa"><img src="assets/illus-rings-amber-a.svg" alt=""></span>
+      <span class="s-gallery-v2__g s-gallery-v2__g--ringsb"><img src="assets/illus-rings-amber-b.svg" alt=""></span>
+    </div>
+    <div class="s-gallery-v2__illus s-gallery-v2__illus--bl">
+      <span class="s-gallery-v2__g s-gallery-v2__g--waves"><img src="assets/illus-waves-teal.svg" alt=""></span>
+    </div>
+  </div>
+  <div class="s-gallery-v2__container container">
+    <div class="s-gallery-v2__head">
+      <span class="s-gallery-v2__eyebrow">Our gallery</span>
+      <h2 class="s-gallery-v2__title">A look inside our studio and events</h2>
+      <p class="s-gallery-v2__sub">Landscape, portrait and square moments from workshops, launches and everyday collaboration.</p>
+      <span class="s-gallery-v2__divider"></span>
+    </div>
+    <div class="s-gallery-v2__masonry">
+      <div class="s-gallery-v2__col">
+        <figure class="s-gallery-v2__item s-gallery-v2__item--h240"><img src="assets/30-gallery-v2-laptop.png" alt="Laptop showing a clean website design on a wooden desk" loading="lazy"></figure>
+        <figure class="s-gallery-v2__item s-gallery-v2__item--h420"><img src="assets/30-gallery-v2-workshop.png" alt="Team brainstorming with sticky notes on a glass wall" loading="lazy"></figure>
+        <figure class="s-gallery-v2__item s-gallery-v2__item--h350"><img src="assets/30-gallery-v2-conference.png" alt="Speaker presenting to a large conference audience" loading="lazy"></figure>
+      </div>
+      <div class="s-gallery-v2__col">
+        <figure class="s-gallery-v2__item s-gallery-v2__item--h350"><img src="assets/30-gallery-v2-sketch.png" alt="Hand sketching a website wireframe on paper next to a tablet" loading="lazy"></figure>
+        <figure class="s-gallery-v2__item s-gallery-v2__item--h240"><img src="assets/30-gallery-v2-analytics.png" alt="Analytics dashboard with charts on a monitor" loading="lazy"></figure>
+        <figure class="s-gallery-v2__item s-gallery-v2__item--h420"><img src="assets/30-gallery-v2-meeting.png" alt="Two colleagues shaking hands across a meeting table" loading="lazy"></figure>
+      </div>
+      <div class="s-gallery-v2__col">
+        <figure class="s-gallery-v2__item s-gallery-v2__item--h420"><img src="assets/30-gallery-v2-studio.png" alt="Presenter speaking in front of a camera in a studio" loading="lazy"></figure>
+        <figure class="s-gallery-v2__item s-gallery-v2__item--h350"><img src="assets/30-gallery-v2-cowork.png" alt="People working at a long table in a bright coworking space" loading="lazy"></figure>
+        <figure class="s-gallery-v2__item s-gallery-v2__item--h240"><img src="assets/30-gallery-v2-office.png" alt="Modern glass office building against a blue sky" loading="lazy"></figure>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-tab-section-1 section" id="tab-section-1">
+  <div class="s-tab-section-1__bg" aria-hidden="true">
+    <div class="s-tab-section-1__illus s-tab-section-1__illus--tl">
+      <span class="s-tab-section-1__g s-tab-section-1__g--dots"><img src="assets/illus-dots-mint.svg" alt=""></span>
+    </div>
+    <div class="s-tab-section-1__illus s-tab-section-1__illus--br">
+      <span class="s-tab-section-1__g s-tab-section-1__g--crosses"><img src="assets/illus-crosses-violet.svg" alt=""></span>
+    </div>
+  </div>
+  <div class="s-tab-section-1__container container">
+    <div class="s-tab-section-1__head">
+      <span class="s-tab-section-1__eyebrow">Explore</span>
+      <h2 class="s-tab-section-1__title">Find the approach that fits you</h2>
+      <p class="s-tab-section-1__sub">Switch between topics to learn how each part of our process works.</p>
+      <span class="s-tab-section-1__divider"></span>
+    </div>
+    <div class="s-tab-section-1__tabs">
+      <div class="s-tab-section-1__list" role="tablist" aria-orientation="vertical">
+        <button class="s-tab-section-1__tab is-active" type="button" role="tab" id="s-tab-section-1-tab0" aria-selected="true" aria-controls="s-tab-section-1-panel0" tabindex="0">
+          <span class="s-tab-section-1__bar"></span><span class="s-tab-section-1__tabtext">Research and discovery</span>
+        </button>
+        <button class="s-tab-section-1__tab" type="button" role="tab" id="s-tab-section-1-tab1" aria-selected="false" aria-controls="s-tab-section-1-panel1" tabindex="-1">
+          <span class="s-tab-section-1__bar"></span><span class="s-tab-section-1__tabtext">Messaging and copy</span>
+        </button>
+        <button class="s-tab-section-1__tab" type="button" role="tab" id="s-tab-section-1-tab2" aria-selected="false" aria-controls="s-tab-section-1-panel2" tabindex="-1">
+          <span class="s-tab-section-1__bar"></span><span class="s-tab-section-1__tabtext">Design and build</span>
+        </button>
+        <button class="s-tab-section-1__tab" type="button" role="tab" id="s-tab-section-1-tab3" aria-selected="false" aria-controls="s-tab-section-1-panel3" tabindex="-1">
+          <span class="s-tab-section-1__bar"></span><span class="s-tab-section-1__tabtext">Testing and growth</span>
+        </button>
+      </div>
+      <div class="s-tab-section-1__panels">
+        <div class="s-tab-section-1__panel" id="s-tab-section-1-panel0" role="tabpanel" aria-labelledby="s-tab-section-1-tab0">
+          <h3 class="s-tab-section-1__panel-title">Research and discovery</h3>
+          <p class="s-tab-section-1__panel-text">Every great page starts with understanding. We interview stakeholders, review your analytics and study your competitors to uncover what your audience truly cares about. You receive a short findings report that sets clear goals, priorities and success metrics before any design work begins, so every decision that follows is grounded in evidence and not guesswork.</p>
+        </div>
+        <div class="s-tab-section-1__panel" id="s-tab-section-1-panel1" role="tabpanel" aria-labelledby="s-tab-section-1-tab1" hidden>
+          <h3 class="s-tab-section-1__panel-title">Messaging and copy</h3>
+          <p class="s-tab-section-1__panel-text">Clear words turn visitors into leads. Our writers shape a message that speaks to your audience in their own language, from the headline and value proposition to every button label. We test two or three headline options and refine the copy together with you until it sounds like your brand at its best.</p>
+        </div>
+        <div class="s-tab-section-1__panel" id="s-tab-section-1-panel2" role="tabpanel" aria-labelledby="s-tab-section-1-tab2" hidden>
+          <h3 class="s-tab-section-1__panel-title">Design and build</h3>
+          <p class="s-tab-section-1__panel-text">We design every page in Figma, so you can review layouts early and give feedback before any code is written. Once approved, the design is built into fast, accessible and fully responsive pages that look right on every screen and connect to your forms, analytics and CRM from day one.</p>
+        </div>
+        <div class="s-tab-section-1__panel" id="s-tab-section-1-panel3" role="tabpanel" aria-labelledby="s-tab-section-1-tab3" hidden>
+          <h3 class="s-tab-section-1__panel-title">Testing and growth</h3>
+          <p class="s-tab-section-1__panel-text">Launch is the start of learning. We run A/B tests on headlines, layouts and offers, review heatmaps and conversion data every month, and recommend small changes that add up. You get a plain-language report showing what we tested, what we learned and what we will try next.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-tab-section-2 section" id="tab-section-2">
+  <div class="s-tab-section-2__bg" aria-hidden="true">
+    <div class="s-tab-section-2__illus s-tab-section-2__illus--tr">
+      <span class="s-tab-section-2__g s-tab-section-2__g--uiwindowa"><img src="assets/illus-uiwindow-teal-a.svg" alt=""></span>
+      <span class="s-tab-section-2__g s-tab-section-2__g--uiwindowb"><img src="assets/illus-uiwindow-teal-b.svg" alt=""></span>
+    </div>
+    <div class="s-tab-section-2__illus s-tab-section-2__illus--bl">
+      <span class="s-tab-section-2__g s-tab-section-2__g--ringsa"><img src="assets/illus-rings-orange-a.svg" alt=""></span>
+      <span class="s-tab-section-2__g s-tab-section-2__g--ringsb"><img src="assets/illus-rings-orange-b.svg" alt=""></span>
+    </div>
+  </div>
+  <div class="s-tab-section-2__container container">
+    <div class="s-tab-section-2__head">
+      <span class="s-tab-section-2__eyebrow">Resources</span>
+      <h2 class="s-tab-section-2__title">Everything you need in one place</h2>
+      <p class="s-tab-section-2__sub">Browse our content library by format and find the right resource for your next project.</p>
+      <span class="s-tab-section-2__divider"></span>
+    </div>
+    <div class="s-tab-section-2__tabs">
+      <div class="s-tab-section-2__bar" role="tablist" aria-orientation="horizontal">
+        <button class="s-tab-section-2__tab is-active" type="button" role="tab" id="s-tab-section-2-tab0" aria-selected="true" aria-controls="s-tab-section-2-panel0" tabindex="0">
+          <img src="assets/32-tab-section-2-icon-edit.svg" alt="" width="22" height="22"><span>Content</span>
+        </button>
+        <button class="s-tab-section-2__tab" type="button" role="tab" id="s-tab-section-2-tab1" aria-selected="false" aria-controls="s-tab-section-2-panel1" tabindex="-1">
+          <img src="assets/32-tab-section-2-icon-form.svg" alt="" width="22" height="22"><span>Form</span>
+        </button>
+        <button class="s-tab-section-2__tab" type="button" role="tab" id="s-tab-section-2-tab2" aria-selected="false" aria-controls="s-tab-section-2-panel2" tabindex="-1">
+          <img src="assets/32-tab-section-2-icon-icons.svg" alt="" width="22" height="22"><span>Icons</span>
+        </button>
+        <button class="s-tab-section-2__tab" type="button" role="tab" id="s-tab-section-2-tab3" aria-selected="false" aria-controls="s-tab-section-2-panel3" tabindex="-1">
+          <img src="assets/32-tab-section-2-icon-video.svg" alt="" width="22" height="22"><span>Video</span>
+        </button>
+        <button class="s-tab-section-2__tab" type="button" role="tab" id="s-tab-section-2-tab4" aria-selected="false" aria-controls="s-tab-section-2-panel4" tabindex="-1">
+          <img src="assets/32-tab-section-2-icon-table.svg" alt="" width="22" height="22"><span>Table</span>
+        </button>
+        <button class="s-tab-section-2__tab" type="button" role="tab" id="s-tab-section-2-tab5" aria-selected="false" aria-controls="s-tab-section-2-panel5" tabindex="-1">
+          <img src="assets/32-tab-section-2-icon-gear.svg" alt="" width="22" height="22"><span>Section</span>
+        </button>
+      </div>
+      <div class="s-tab-section-2__panel" id="s-tab-section-2-panel0" role="tabpanel" aria-labelledby="s-tab-section-2-tab0">
+        <h3 class="s-tab-section-2__panel-title">Written guides and long-form content</h3>
+        <p class="s-tab-section-2__panel-text">Our library of practical guides covers everything from headline formulas to full campaign playbooks. Each resource includes real examples, ready-to-use templates and step-by-step checklists so you can apply what you learn the same day. New material is added every month based on the questions our clients ask most.</p>
+      </div>
+      <div class="s-tab-section-2__panel" id="s-tab-section-2-panel1" role="tabpanel" aria-labelledby="s-tab-section-2-tab1" hidden>
+        <h3 class="s-tab-section-2__panel-title">Forms that turn visitors into leads</h3>
+        <p class="s-tab-section-2__panel-text">Learn how to design short, friendly forms that people actually finish. We share field-by-field recommendations, thank-you page ideas and examples of progressive profiling that keep your CRM clean while asking for only what you need at each step.</p>
+      </div>
+      <div class="s-tab-section-2__panel" id="s-tab-section-2-panel2" role="tabpanel" aria-labelledby="s-tab-section-2-tab2" hidden>
+        <h3 class="s-tab-section-2__panel-title">Icon sets and visual assets</h3>
+        <p class="s-tab-section-2__panel-text">Download consistent, lightweight icon sets and illustration packs that match your brand colors. Every file is optimized for the web, available as SVG and PNG, and comes with simple usage notes so your pages always look polished and cohesive.</p>
+      </div>
+      <div class="s-tab-section-2__panel" id="s-tab-section-2-panel3" role="tabpanel" aria-labelledby="s-tab-section-2-tab3" hidden>
+        <h3 class="s-tab-section-2__panel-title">Video walkthroughs and webinars</h3>
+        <p class="s-tab-section-2__panel-text">Watch short tutorials and recorded webinars that show our process in action. From building a page in an afternoon to reading conversion reports, each video is under fifteen minutes and comes with a summary and links to related resources.</p>
+      </div>
+      <div class="s-tab-section-2__panel" id="s-tab-section-2-panel4" role="tabpanel" aria-labelledby="s-tab-section-2-tab4" hidden>
+        <h3 class="s-tab-section-2__panel-title">Comparison tables and data sheets</h3>
+        <p class="s-tab-section-2__panel-text">Compare packages, features and benchmarks side by side. Our data sheets summarize typical conversion rates by industry, page type and traffic source, helping you set realistic targets and spot where the biggest opportunities are hiding.</p>
+      </div>
+      <div class="s-tab-section-2__panel" id="s-tab-section-2-panel5" role="tabpanel" aria-labelledby="s-tab-section-2-tab5" hidden>
+        <h3 class="s-tab-section-2__panel-title">Ready-made page sections</h3>
+        <p class="s-tab-section-2__panel-text">Browse a catalog of proven page sections such as heroes, testimonials, pricing blocks and calls to action. Each section is tested, responsive and easy to customize, so you can assemble a complete page in a fraction of the usual time.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-latest-news section" id="latest-news">
+  <div class="section__bg s-latest-news__bg" aria-hidden="true">
+    <div class="s-latest-news__ill s-latest-news__ill--tl" aria-hidden="true">
+      <span class="s-latest-news__piece s-latest-news__piece--arcs1"><img src="assets/illus-arcs-violet-1.svg" alt=""></span>
+      <span class="s-latest-news__piece s-latest-news__piece--arcs2"><img src="assets/illus-arcs-violet-2.svg" alt=""></span>
+    </div>
+    <div class="s-latest-news__ill s-latest-news__ill--br" aria-hidden="true">
+      <span class="s-latest-news__piece s-latest-news__piece--dots1"><img src="assets/illus-dots-sky.svg" alt=""></span>
+    </div>
+  </div>
+  <div class="container s-latest-news__container">
+    <div class="s-latest-news__heading">
+      <span class="eyebrow s-latest-news__eyebrow">Latest news</span>
+      <h2 class="s-latest-news__title">Insights to help you convert more visitors</h2>
+      <p class="s-latest-news__sub">Short, practical reads from our strategists, published every week.</p>
+      <span class="s-latest-news__divider"></span>
+    </div>
+    <div class="s-latest-news__layout">
+      <article class="s-latest-news__card s-latest-news__card--large">
+        <img class="s-latest-news__large-img" src="assets/33-latest-news-main.png" alt="Frustrated professional looking at a laptop showing a falling conversion chart">
+        <div class="s-latest-news__large-body">
+          <p class="s-latest-news__meta s-latest-news__meta--lg">NOVEMBER 18, 2026 &nbsp;·&nbsp; 6 MIN READ</p>
+          <h3 class="s-latest-news__large-title">10 landing page mistakes that quietly kill your conversion rate</h3>
+          <p class="s-latest-news__large-text">From slow load times to buried calls to action, these common errors cost you leads every day. Here is how to spot them in minutes and fix them before your next campaign goes live.</p>
+          <a class="s-latest-news__more" href="#">Read more <img src="assets/33-latest-news-arrow.svg" alt=""></a>
+        </div>
+      </article>
+      <div class="s-latest-news__column">
+        <article class="s-latest-news__card s-latest-news__card--small">
+          <img class="s-latest-news__card-img" src="assets/33-latest-news-headline.png" alt="Person typing on a laptop keyboard next to a notebook">
+          <div class="s-latest-news__card-body">
+            <p class="s-latest-news__meta">NOVEMBER 11, 2026 &nbsp;·&nbsp; 4 MIN READ</p>
+            <h3 class="s-latest-news__card-title">How to write a headline that earns the next sentence</h3>
+            <p class="s-latest-news__card-text">A great headline sets a promise your page can keep. Use these five proven formulas to hook visitors in under three seconds.</p>
+            <a class="s-latest-news__more" href="#">Read more <img src="assets/33-latest-news-arrow.svg" alt=""></a>
+          </div>
+        </article>
+        <article class="s-latest-news__card s-latest-news__card--small">
+          <img class="s-latest-news__card-img" src="assets/33-latest-news-testing.png" alt="Two tablets showing website layouts on a wooden desk">
+          <div class="s-latest-news__card-body">
+            <p class="s-latest-news__meta">NOVEMBER 4, 2026 &nbsp;·&nbsp; 5 MIN READ</p>
+            <h3 class="s-latest-news__card-title">A/B testing for small teams: where to start and what to ignore</h3>
+            <p class="s-latest-news__card-text">You do not need huge traffic to learn from experiments. Focus on one change at a time and measure what matters most.</p>
+            <a class="s-latest-news__more" href="#">Read more <img src="assets/33-latest-news-arrow.svg" alt=""></a>
+          </div>
+        </article>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-map-section-1 section" id="map-section-1">
+  <div class="section__bg s-map-section-1__bg" aria-hidden="true">
+    <div class="s-map-section-1__ill s-map-section-1__ill--tr" aria-hidden="true">
+      <span class="s-map-section-1__piece s-map-section-1__piece--blob1"><img src="assets/illus-blob-orange-1.svg" alt=""></span>
+      <span class="s-map-section-1__piece s-map-section-1__piece--blob2"><img src="assets/illus-blob-orange-2.svg" alt=""></span>
+      <span class="s-map-section-1__piece s-map-section-1__piece--blob3"><img src="assets/illus-blob-orange-3.svg" alt=""></span>
+    </div>
+    <div class="s-map-section-1__ill s-map-section-1__ill--bl" aria-hidden="true">
+      <span class="s-map-section-1__piece s-map-section-1__piece--uiwindow1"><img src="assets/illus-uiwindow-amber-1.svg" alt=""></span>
+      <span class="s-map-section-1__piece s-map-section-1__piece--uiwindow2"><img src="assets/illus-uiwindow-amber-2.svg" alt=""></span>
+    </div>
+  </div>
+  <div class="container s-map-section-1__container">
+    <div class="s-map-section-1__heading">
+      <span class="eyebrow s-map-section-1__eyebrow">Visit us</span>
+      <h2 class="s-map-section-1__title">Find us in the heart of the city</h2>
+      <p class="s-map-section-1__sub">Drop by our studio for a coffee and a conversation about your next project.</p>
+      <span class="s-map-section-1__divider"></span>
+    </div>
+    <div class="s-map-section-1__map">
+      <img class="s-map-section-1__map-img" src="assets/34-map-section-1-map.png" alt="Map showing the Inbound Agency studio location on Market Street, San Francisco">
+      <div class="s-map-section-1__card">
+        <div class="s-map-section-1__info">
+          <p class="s-map-section-1__name">Inbound Agency Studio</p>
+          <p class="s-map-section-1__address">2130 Market Street, San Francisco, CA 94117, USA</p>
+          <p class="s-map-section-1__rating"><span class="s-map-section-1__score">4.8</span><span class="s-map-section-1__stars" aria-hidden="true">★★★★★</span><span class="s-map-section-1__reviews">128 reviews</span></p>
+          <a class="s-map-section-1__larger" href="#">View larger map</a>
+        </div>
+        <div class="s-map-section-1__actions">
+          <a class="s-map-section-1__action" href="#"><img src="assets/34-map-section-1-icon-nav.svg" alt="">Directions</a>
+          <a class="s-map-section-1__action" href="#"><img src="assets/34-map-section-1-icon-star.svg" alt="">Save</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-map-section-2 section" id="map-section-2">
+  <div class="section__bg s-map-section-2__bg" aria-hidden="true">
+    <div class="s-map-section-2__ill s-map-section-2__ill--tl" aria-hidden="true">
+      <span class="s-map-section-2__piece s-map-section-2__piece--waves1"><img src="assets/illus-waves-sky.svg" alt=""></span>
+    </div>
+    <div class="s-map-section-2__ill s-map-section-2__ill--br" aria-hidden="true">
+      <span class="s-map-section-2__piece s-map-section-2__piece--arcs1"><img src="assets/illus-arcs-mint-1.svg" alt=""></span>
+      <span class="s-map-section-2__piece s-map-section-2__piece--arcs2"><img src="assets/illus-arcs-mint-2.svg" alt=""></span>
+    </div>
+  </div>
+  <div class="container s-map-section-2__container">
+    <div class="s-map-section-2__heading">
+      <span class="eyebrow s-map-section-2__eyebrow">Washington office</span>
+      <h2 class="s-map-section-2__title">Our Washington, DC office</h2>
+      <p class="s-map-section-2__sub">Meet our east coast team in person, or reach out any time by phone or email.</p>
+      <span class="s-map-section-2__divider"></span>
+    </div>
+    <div class="s-map-section-2__layout">
+      <div class="s-map-section-2__details">
+        <h3 class="s-map-section-2__city">WASHINGTON</h3>
+        <div class="s-map-section-2__row"><img src="assets/35-map-section-2-icon-pin.svg" alt=""><p>908 New Hampshire Avenue NW, Suite 100, Washington, DC 20037, United States</p></div>
+        <div class="s-map-section-2__row"><img src="assets/35-map-section-2-icon-phone.svg" alt=""><p><a href="tel:+19168752235">+1 (916) 875-2235</a></p></div>
+        <div class="s-map-section-2__row"><img src="assets/35-map-section-2-icon-mail.svg" alt=""><p><a href="mailto:info@inboundagency.com">info@inboundagency.com</a></p></div>
+      </div>
+      <div class="s-map-section-2__map">
+        <img src="assets/35-map-section-2-map.png" alt="Map showing the Washington, DC office location">
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-two-column-contact-sales section" id="two-column-contact-sales">
+  <div class="section__bg s-two-column-contact-sales__bg" aria-hidden="true">
+    <div class="s-two-column-contact-sales__ill s-two-column-contact-sales__ill--tr" aria-hidden="true">
+      <span class="s-two-column-contact-sales__piece s-two-column-contact-sales__piece--crosses1"><img src="assets/illus-crosses-amber.svg" alt=""></span>
+    </div>
+    <div class="s-two-column-contact-sales__ill s-two-column-contact-sales__ill--bl" aria-hidden="true">
+      <span class="s-two-column-contact-sales__piece s-two-column-contact-sales__piece--blob1"><img src="assets/illus-blob-teal-1.svg" alt=""></span>
+      <span class="s-two-column-contact-sales__piece s-two-column-contact-sales__piece--blob2"><img src="assets/illus-blob-teal-2.svg" alt=""></span>
+      <span class="s-two-column-contact-sales__piece s-two-column-contact-sales__piece--blob3"><img src="assets/illus-blob-teal-3.svg" alt=""></span>
+    </div>
+  </div>
+  <div class="container s-two-column-contact-sales__container">
+    <div class="s-two-column-contact-sales__heading">
+      <span class="eyebrow s-two-column-contact-sales__eyebrow">Contact</span>
+      <h2 class="s-two-column-contact-sales__title">Talk to our team your way</h2>
+      <p class="s-two-column-contact-sales__sub">Prefer a call or an email? Pick the channel that suits you and we will get back to you quickly.</p>
+      <span class="s-two-column-contact-sales__divider"></span>
+    </div>
+    <div class="s-two-column-contact-sales__panels">
+      <div class="s-two-column-contact-sales__panel">
+        <img class="s-two-column-contact-sales__icon" src="assets/36-two-column-contact-sales-icon-phone.svg" alt="">
+        <h3 class="s-two-column-contact-sales__panel-title">Contact sales</h3>
+        <p class="s-two-column-contact-sales__panel-text">Speak with a specialist about pricing, packages and the best way to get started for your team and budget.</p>
+        <div class="s-two-column-contact-sales__contact">
+          <a class="s-two-column-contact-sales__phone" href="tel:+15550123456">+1 (555) 012-3456</a>
+          <a class="s-two-column-contact-sales__email" href="mailto:sales@inboundagency.com">sales@inboundagency.com</a>
+        </div>
+        <a class="btn s-two-column-contact-sales__btn" href="tel:+15550123456">Request a call</a>
+      </div>
+      <div class="s-two-column-contact-sales__panel">
+        <img class="s-two-column-contact-sales__icon" src="assets/36-two-column-contact-sales-icon-mail.svg" alt="">
+        <h3 class="s-two-column-contact-sales__panel-title">Contact support</h3>
+        <p class="s-two-column-contact-sales__panel-text">Already a client? Send us your question and our support team will reply within one business day with clear next steps.</p>
+        <div class="s-two-column-contact-sales__contact">
+          <a class="s-two-column-contact-sales__phone" href="tel:+15550127788">+1 (555) 012-7788</a>
+          <a class="s-two-column-contact-sales__email" href="mailto:support@inboundagency.com">support@inboundagency.com</a>
+        </div>
+        <a class="btn s-two-column-contact-sales__btn" href="mailto:support@inboundagency.com">Email support</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="s-ebook-download-band section" id="ebook-download-band">
+  <div class="section__bg s-ebook-download-band__bg" aria-hidden="true">
+    <div class="s-ebook-download-band__ill s-ebook-download-band__ill--tl" aria-hidden="true">
+      <span class="s-ebook-download-band__piece s-ebook-download-band__piece--rings1"><img src="assets/illus-rings-teal-1.svg" alt=""></span>
+      <span class="s-ebook-download-band__piece s-ebook-download-band__piece--rings2"><img src="assets/illus-rings-teal-2.svg" alt=""></span>
+    </div>
+    <div class="s-ebook-download-band__ill s-ebook-download-band__ill--br" aria-hidden="true">
+      <span class="s-ebook-download-band__piece s-ebook-download-band__piece--waves1"><img src="assets/illus-waves-white.svg" alt=""></span>
+    </div>
+  </div>
+  <div class="container s-ebook-download-band__container">
+    <span class="eyebrow s-ebook-download-band__eyebrow">Free ebook</span>
+    <h2 class="s-ebook-download-band__title">The Landing Page Conversion Handbook</h2>
+    <p class="s-ebook-download-band__text">A practical 48-page guide with checklists, templates and real before and after examples to help you turn more visitors into customers. Download it free and start improving your pages today.</p>
+    <a class="btn s-ebook-download-band__btn" href="#">Download now</a>
+  </div>
+</section>
+
+<section class="s-full-image-section section" id="full-image-section">
+  <div class="section__bg s-full-image-section__bg" aria-hidden="true">
+    <div class="s-full-image-section__ill s-full-image-section__ill--tr" aria-hidden="true">
+      <span class="s-full-image-section__piece s-full-image-section__piece--dots1"><img src="assets/illus-dots-teal.svg" alt=""></span>
+    </div>
+    <div class="s-full-image-section__ill s-full-image-section__ill--bl" aria-hidden="true">
+      <span class="s-full-image-section__piece s-full-image-section__piece--crosses1"><img src="assets/illus-crosses-orange.svg" alt=""></span>
+    </div>
+  </div>
+  <div class="container s-full-image-section__container">
+    <div class="s-full-image-section__heading">
+      <span class="eyebrow s-full-image-section__eyebrow">Product tour</span>
+      <h2 class="s-full-image-section__title">See your next landing page in action</h2>
+      <p class="s-full-image-section__sub">A clean, fast and fully responsive page that looks great on every screen and guides visitors to act.</p>
+      <span class="s-full-image-section__divider"></span>
+    </div>
+    <div class="s-full-image-section__laptop">
+      <div class="s-full-image-section__screen">
+        <img class="s-full-image-section__shot" src="assets/38-full-image-section-laptop-screen.svg" alt="Landing page design displayed on a laptop screen">
+      </div>
+      <div class="s-full-image-section__base"></div>
+    </div>
+  </div>
+</section>
+
+<section class="s-sign-up-form-1 section" id="sign-up-form-1">
+  <div class="section__bg s-sign-up-form-1__bg" aria-hidden="true">
+    <div class="s-sign-up-form-1__ill s-sign-up-form-1__ill--tl" aria-hidden="true">
+      <span class="s-sign-up-form-1__piece s-sign-up-form-1__piece--uiwindow1"><img src="assets/illus-uiwindow-violet-1.svg" alt=""></span>
+      <span class="s-sign-up-form-1__piece s-sign-up-form-1__piece--uiwindow2"><img src="assets/illus-uiwindow-violet-2.svg" alt=""></span>
+    </div>
+    <div class="s-sign-up-form-1__ill s-sign-up-form-1__ill--br" aria-hidden="true">
+      <span class="s-sign-up-form-1__piece s-sign-up-form-1__piece--rings1"><img src="assets/illus-rings-sky-1.svg" alt=""></span>
+      <span class="s-sign-up-form-1__piece s-sign-up-form-1__piece--rings2"><img src="assets/illus-rings-sky-2.svg" alt=""></span>
+    </div>
+  </div>
+  <div class="container s-sign-up-form-1__container">
+    <div class="s-sign-up-form-1__heading">
+      <span class="eyebrow s-sign-up-form-1__eyebrow">Sign up</span>
+      <h2 class="s-sign-up-form-1__title">Create your free account</h2>
+      <p class="s-sign-up-form-1__sub">Join in less than a minute. No credit card required and you can cancel any time.</p>
+      <span class="s-sign-up-form-1__divider"></span>
+    </div>
+    <form class="s-sign-up-form-1__card" action="#" method="post">
+      <div class="s-sign-up-form-1__row">
+        <div class="field s-sign-up-form-1__field">
+          <label for="sign-up-form-1-first-name">First name *</label>
+          <input id="sign-up-form-1-first-name" name="first-name" type="text" placeholder="Jane" required autocomplete="given-name">
+        </div>
+        <div class="field s-sign-up-form-1__field">
+          <label for="sign-up-form-1-last-name">Last name *</label>
+          <input id="sign-up-form-1-last-name" name="last-name" type="text" placeholder="Cooper" required autocomplete="family-name">
+        </div>
+      </div>
+      <div class="field s-sign-up-form-1__field">
+        <label for="sign-up-form-1-email">Work email *</label>
+        <input id="sign-up-form-1-email" name="email" type="email" placeholder="jane@company.com" required autocomplete="email">
+      </div>
+      <div class="field s-sign-up-form-1__field">
+        <label for="sign-up-form-1-phone">Phone number</label>
+        <input id="sign-up-form-1-phone" name="phone" type="tel" placeholder="+1 (555) 000-0000" autocomplete="tel">
+      </div>
+      <div class="field s-sign-up-form-1__field">
+        <label for="sign-up-form-1-source">How did you hear about us?</label>
+        <select id="sign-up-form-1-source" name="source">
+          <option value="">Select an option</option>
+          <option>Search engine</option>
+          <option>Social media</option>
+          <option>Referral</option>
+          <option>Other</option>
+        </select>
+      </div>
+      <label class="s-sign-up-form-1__consent">
+        <input type="checkbox" name="consent">
+        <span>I agree to receive helpful emails and accept the privacy policy. You can unsubscribe at any time.</span>
+      </label>
+      <button class="btn s-sign-up-form-1__btn" type="submit">Create my account</button>
+      <p class="s-sign-up-form-1__note">* Required fields</p>
+    </form>
+  </div>
+</section>
+
+<section class="s-ebook-form section" id="ebook-form">
+  <div class="section__bg s-ebook-form__bg" aria-hidden="true">
+    <div class="s-ebook-form__ill s-ebook-form__ill--tr" aria-hidden="true">
+      <span class="s-ebook-form__piece s-ebook-form__piece--arcs1"><img src="assets/illus-arcs-orange-1.svg" alt=""></span>
+      <span class="s-ebook-form__piece s-ebook-form__piece--arcs2"><img src="assets/illus-arcs-orange-2.svg" alt=""></span>
+    </div>
+    <div class="s-ebook-form__ill s-ebook-form__ill--bl" aria-hidden="true">
+      <span class="s-ebook-form__piece s-ebook-form__piece--dots1"><img src="assets/illus-dots-amber.svg" alt=""></span>
+    </div>
+  </div>
+  <div class="container s-ebook-form__container">
+    <div class="s-ebook-form__columns">
+      <div class="s-ebook-form__cover">
+        <img src="assets/40-ebook-form-cover.svg" alt="Cover of The Landing Page Conversion Handbook ebook">
+      </div>
+      <form class="s-ebook-form__form" action="#" method="post">
+        <span class="eyebrow s-ebook-form__eyebrow">Free download</span>
+        <h2 class="s-ebook-form__title">Get the ebook for free</h2>
+        <p class="s-ebook-form__text">Learn the exact framework our clients use to double their conversions. Enter your details and the guide will land in your inbox right away.</p>
+        <ul class="s-ebook-form__checks">
+          <li class="check-item s-ebook-form__check"><img src="assets/40-ebook-form-icon-check.svg" alt=""><span>48 pages of practical, example-led advice</span></li>
+          <li class="check-item s-ebook-form__check"><img src="assets/40-ebook-form-icon-check.svg" alt=""><span>Checklists and templates you can copy today</span></li>
+        </ul>
+        <div class="field s-ebook-form__field">
+          <label for="ebook-form-name">Full name</label>
+          <input id="ebook-form-name" name="name" type="text" placeholder="Jane Cooper" autocomplete="name">
+        </div>
+        <div class="field s-ebook-form__field">
+          <label for="ebook-form-email">Email address</label>
+          <input id="ebook-form-email" name="email" type="email" placeholder="jane@company.com" required autocomplete="email">
+        </div>
+        <button class="btn s-ebook-form__btn" type="submit">Download now</button>
+      </form>
+    </div>
+  </div>
+</section>
+
+<section class="s-video-section section" id="video" aria-labelledby="video-section-title">
+  <div class="s-video-section__bg" aria-hidden="true">
+    <div class="s-video-section__il s-video-section__il--1">
+      <span class="s-video-section__g s-video-section__g--blobsky1"><img src="assets/illus-blob-sky-1.svg" alt="" loading="lazy"></span>
+      <span class="s-video-section__g s-video-section__g--blobsky2"><img src="assets/illus-blob-sky-2.svg" alt="" loading="lazy"></span>
+      <span class="s-video-section__g s-video-section__g--blobsky3"><img src="assets/illus-blob-sky-3.svg" alt="" loading="lazy"></span>
+    </div>
+    <div class="s-video-section__il s-video-section__il--2">
+      <span class="s-video-section__g s-video-section__g--uiwindowmint1"><img src="assets/illus-uiwindow-mint-1.svg" alt="" loading="lazy"></span>
+      <span class="s-video-section__g s-video-section__g--uiwindowmint2"><img src="assets/illus-uiwindow-mint-2.svg" alt="" loading="lazy"></span>
+    </div>
+  </div>
+  <div class="s-video-section__container container">
+    <div class="s-video-section__heading">
+      <span class="eyebrow s-video-section__eyebrow">Watch</span>
+      <h2 class="s-video-section__title" id="video-section-title">See how our process works in two minutes</h2>
+      <p class="s-video-section__lead">A short walkthrough of how we take a project from first idea to measurable results.</p>
+      <span class="s-video-section__divider"></span>
+    </div>
+    <div class="s-video-section__player" data-video-id="2An2Hj5xj5s">
+      <a class="s-video-section__poster" href="https://www.youtube.com/watch?v=2An2Hj5xj5s" target="_blank" rel="noopener" aria-label="Play video: See how our process works in two minutes">
+        <img class="s-video-section__thumb" src="assets/41-video-section-thumb.png" alt="Presenter smiling in an office, video thumbnail" loading="lazy">
+        <span class="s-video-section__play"><img src="assets/41-video-section-play-icon.svg" alt=""></span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<section class="s-sign-up-form-2 section" id="newsletter">
+  <div class="s-sign-up-form-2__bg" aria-hidden="true">
+    <div class="s-sign-up-form-2__il s-sign-up-form-2__il--1">
+      <span class="s-sign-up-form-2__g s-sign-up-form-2__g--wavesamber1"><img src="assets/illus-waves-amber-1.svg" alt="" loading="lazy"></span>
+    </div>
+    <div class="s-sign-up-form-2__il s-sign-up-form-2__il--2">
+      <span class="s-sign-up-form-2__g s-sign-up-form-2__g--arcsteal1"><img src="assets/illus-arcs-teal-1.svg" alt="" loading="lazy"></span>
+      <span class="s-sign-up-form-2__g s-sign-up-form-2__g--arcsteal2"><img src="assets/illus-arcs-teal-2.svg" alt="" loading="lazy"></span>
+    </div>
+  </div>
+  <form class="s-sign-up-form-2__container container" action="#" method="post">
+    <h2 class="s-sign-up-form-2__title">Sign up to our newsletter and receive goodies</h2>
+    <p class="s-sign-up-form-2__lead">Get exclusive tips, templates and early access to new guides delivered straight to your inbox.</p>
+    <div class="s-sign-up-form-2__fields">
+      <div class="field s-sign-up-form-2__field">
+        <label for="sign-up-form-2-first">First name</label>
+        <input id="sign-up-form-2-first" name="firstname" type="text" placeholder="Jane" autocomplete="given-name">
+      </div>
+      <div class="field s-sign-up-form-2__field">
+        <label for="sign-up-form-2-email">Email address</label>
+        <input id="sign-up-form-2-email" name="email" type="email" placeholder="jane@company.com" autocomplete="email" required>
+      </div>
+    </div>
+    <button class="btn s-sign-up-form-2__btn" type="submit">Subscribe now</button>
+  </form>
+</section>
+
+<section class="s-speaker-section section" id="speakers" aria-labelledby="speaker-section-title">
+  <div class="s-speaker-section__bg" aria-hidden="true">
+    <div class="s-speaker-section__il s-speaker-section__il--1">
+      <span class="s-speaker-section__g s-speaker-section__g--crossesmint1"><img src="assets/illus-crosses-mint-1.svg" alt="" loading="lazy"></span>
+    </div>
+    <div class="s-speaker-section__il s-speaker-section__il--2">
+      <span class="s-speaker-section__g s-speaker-section__g--blobviolet1"><img src="assets/illus-blob-violet-1.svg" alt="" loading="lazy"></span>
+      <span class="s-speaker-section__g s-speaker-section__g--blobviolet2"><img src="assets/illus-blob-violet-2.svg" alt="" loading="lazy"></span>
+      <span class="s-speaker-section__g s-speaker-section__g--blobviolet3"><img src="assets/illus-blob-violet-3.svg" alt="" loading="lazy"></span>
+    </div>
+  </div>
+  <div class="s-speaker-section__container container">
+    <div class="s-speaker-section__heading">
+      <span class="eyebrow s-speaker-section__eyebrow">Speakers</span>
+      <h2 class="s-speaker-section__title" id="speaker-section-title">Meet our summit speakers</h2>
+      <p class="s-speaker-section__lead">Learn from marketing leaders who have scaled brands, teams and campaigns around the world.</p>
+      <span class="s-speaker-section__divider"></span>
+    </div>
+    <ul class="s-speaker-section__list">
+      <li class="s-speaker-section__card">
+        <img class="s-speaker-section__photo" src="assets/43-speaker-section-speaker-1.png" alt="Portrait of Maria Lopez" loading="lazy" width="230" height="230">
+        <h3 class="s-speaker-section__name">Maria Lopez</h3>
+        <p class="s-speaker-section__role">Founder, Lumen Labs</p>
+      </li>
+      <li class="s-speaker-section__card">
+        <img class="s-speaker-section__photo" src="assets/43-speaker-section-speaker-2.png" alt="Portrait of Daniel Kim" loading="lazy" width="230" height="230">
+        <h3 class="s-speaker-section__name">Daniel Kim</h3>
+        <p class="s-speaker-section__role">Head of Growth, Northwind</p>
+      </li>
+      <li class="s-speaker-section__card">
+        <img class="s-speaker-section__photo" src="assets/43-speaker-section-speaker-3.png" alt="Portrait of Amara Okafor" loading="lazy" width="230" height="230">
+        <h3 class="s-speaker-section__name">Amara Okafor</h3>
+        <p class="s-speaker-section__role">UX Director, Brightpath</p>
+      </li>
+      <li class="s-speaker-section__card">
+        <img class="s-speaker-section__photo" src="assets/43-speaker-section-speaker-4.png" alt="Portrait of Liam Carter" loading="lazy" width="230" height="230">
+        <h3 class="s-speaker-section__name">Liam Carter</h3>
+        <p class="s-speaker-section__role">CEO, Fieldstone Group</p>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<section class="s-download-form section" id="download">
+  <div class="s-download-form__bg" aria-hidden="true">
+    <div class="s-download-form__il s-download-form__il--1">
+      <span class="s-download-form__g s-download-form__g--ringsteal1"><img src="assets/illus-rings-teal-1.svg" alt="" loading="lazy"></span>
+      <span class="s-download-form__g s-download-form__g--ringsteal2"><img src="assets/illus-rings-teal-2.svg" alt="" loading="lazy"></span>
+    </div>
+    <div class="s-download-form__il s-download-form__il--2">
+      <span class="s-download-form__g s-download-form__g--wavesorange1"><img src="assets/illus-waves-orange-1.svg" alt="" loading="lazy"></span>
+    </div>
+  </div>
+  <div class="s-download-form__container container">
+    <div class="s-download-form__copy">
+      <span class="eyebrow s-download-form__eyebrow">Download now</span>
+      <h2 class="s-download-form__title">Get the ebook and start converting more visitors</h2>
+      <p class="s-download-form__lead">Fill in the short form and we will send you instant access to the full guide, plus a bonus template pack for your next campaign.</p>
+    </div>
+    <form class="s-download-form__card" action="#" method="post">
+      <div class="s-download-form__row">
+        <div class="field s-download-form__field">
+          <label for="download-form-firstname">First name *</label>
+          <input id="download-form-firstname" name="firstname" type="text" placeholder="Jane" required autocomplete="given-name">
+        </div>
+        <div class="field s-download-form__field">
+          <label for="download-form-lastname">Last name *</label>
+          <input id="download-form-lastname" name="lastname" type="text" placeholder="Cooper" required autocomplete="family-name">
+        </div>
+      </div>
+      <div class="field s-download-form__field">
+          <label for="download-form-email">Email address *</label>
+          <input id="download-form-email" name="email" type="email" placeholder="jane@company.com" required autocomplete="email">
+        </div>
+      <div class="field s-download-form__field">
+          <label for="download-form-company">Company name</label>
+          <input id="download-form-company" name="company" type="text" placeholder="Acme Industries" autocomplete="organization">
+        </div>
+      <button class="btn s-download-form__btn" type="submit">Download now</button>
+    </form>
+  </div>
+</section>
+
+<section class="s-header-countdown section" id="webinar" aria-labelledby="header-countdown-title">
+  <div class="s-header-countdown__bg" aria-hidden="true">
+    <div class="s-header-countdown__il s-header-countdown__il--1">
+      <span class="s-header-countdown__g s-header-countdown__g--dotsteal1"><img src="assets/illus-dots-teal-1.svg" alt="" loading="lazy"></span>
+    </div>
+    <div class="s-header-countdown__il s-header-countdown__il--2">
+      <span class="s-header-countdown__g s-header-countdown__g--crosseswhite1"><img src="assets/illus-crosses-white-1.svg" alt="" loading="lazy"></span>
+    </div>
+  </div>
+  <img class="s-header-countdown__decor-circle" src="assets/45-header-countdown-decor-circle.svg" alt="" aria-hidden="true">
+  <img class="s-header-countdown__decor-ring" src="assets/45-header-countdown-decor-ring.svg" alt="" aria-hidden="true">
+  <div class="s-header-countdown__container container">
+    <span class="eyebrow">Live webinar</span>
+    <h1 class="s-header-countdown__title" id="header-countdown-title">Landing pages that convert: join our free live webinar</h1>
+    <p class="s-header-countdown__lead">Discover the five changes that lifted conversion rates by 40% on average. Includes a live page teardown and a Q&amp;A with our strategists.</p>
+    <div class="s-header-countdown__countdown" role="timer" aria-label="Time until the webinar starts" data-countdown data-days="3" data-hours="12" data-minutes="45" data-seconds="30">
+      <div class="s-header-countdown__unit"><span class="s-header-countdown__num" data-unit="days">03</span><span class="s-header-countdown__label">Days</span></div>
+      <span class="s-header-countdown__sep" aria-hidden="true">:</span>
+      <div class="s-header-countdown__unit"><span class="s-header-countdown__num" data-unit="hours">12</span><span class="s-header-countdown__label">Hours</span></div>
+      <span class="s-header-countdown__sep" aria-hidden="true">:</span>
+      <div class="s-header-countdown__unit"><span class="s-header-countdown__num" data-unit="minutes">45</span><span class="s-header-countdown__label">Minutes</span></div>
+      <span class="s-header-countdown__sep" aria-hidden="true">:</span>
+      <div class="s-header-countdown__unit"><span class="s-header-countdown__num" data-unit="seconds">30</span><span class="s-header-countdown__label">Seconds</span></div>
+    </div>
+    <a class="btn s-header-countdown__btn" href="#download">Reserve my seat</a>
+  </div>
+</section>
+
+<section class="s-three-column-contact-strip section" id="contact" aria-labelledby="three-column-contact-strip-title">
+  <div class="s-three-column-contact-strip__bg" aria-hidden="true">
+    <div class="s-three-column-contact-strip__il s-three-column-contact-strip__il--1">
+      <span class="s-three-column-contact-strip__g s-three-column-contact-strip__g--uiwindoworange1"><img src="assets/illus-uiwindow-orange-1.svg" alt="" loading="lazy"></span>
+      <span class="s-three-column-contact-strip__g s-three-column-contact-strip__g--uiwindoworange2"><img src="assets/illus-uiwindow-orange-2.svg" alt="" loading="lazy"></span>
+    </div>
+    <div class="s-three-column-contact-strip__il s-three-column-contact-strip__il--2">
+      <span class="s-three-column-contact-strip__g s-three-column-contact-strip__g--ringsamber1"><img src="assets/illus-rings-amber-1.svg" alt="" loading="lazy"></span>
+      <span class="s-three-column-contact-strip__g s-three-column-contact-strip__g--ringsamber2"><img src="assets/illus-rings-amber-2.svg" alt="" loading="lazy"></span>
+    </div>
+  </div>
+  <div class="s-three-column-contact-strip__container container">
+    <div class="s-three-column-contact-strip__heading">
+      <span class="eyebrow s-three-column-contact-strip__eyebrow">Get in touch</span>
+      <h2 class="s-three-column-contact-strip__title" id="three-column-contact-strip-title">We are here whenever you need us</h2>
+      <p class="s-three-column-contact-strip__lead">Reach out by email or phone and a real person will reply within one business day.</p>
+      <span class="s-three-column-contact-strip__divider"></span>
+    </div>
+    <ul class="s-three-column-contact-strip__strip">
+      <li class="s-three-column-contact-strip__item">
+        <img class="s-three-column-contact-strip__icon" src="assets/46-contact-icon-mail.svg" alt="">
+        <div class="s-three-column-contact-strip__text">
+          <span class="s-three-column-contact-strip__label">E-mail address</span>
+          <a class="s-three-column-contact-strip__value" href="mailto:hello@inboundagency.com">hello@inboundagency.com</a>
+        </div>
+      </li>
+      <li class="s-three-column-contact-strip__item">
+        <img class="s-three-column-contact-strip__icon" src="assets/46-contact-icon-phone.svg" alt="">
+        <div class="s-three-column-contact-strip__text">
+          <span class="s-three-column-contact-strip__label">Call us today</span>
+          <a class="s-three-column-contact-strip__value" href="tel:+15550123456">+1 (555) 012-3456</a>
+        </div>
+      </li>
+      <li class="s-three-column-contact-strip__item">
+        <img class="s-three-column-contact-strip__icon" src="assets/46-contact-icon-shield.svg" alt="">
+        <div class="s-three-column-contact-strip__text">
+          <span class="s-three-column-contact-strip__label">Money-back guarantee</span>
+          <span class="s-three-column-contact-strip__value">20-day satisfaction promise</span>
+        </div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+</main>
+<footer class="s-footer">
+  <div class="s-footer__bg" aria-hidden="true">
+    <div class="s-footer__il s-footer__il--1">
+      <span class="s-footer__g s-footer__g--arcsteal1"><img src="assets/illus-arcs-teal-1.svg" alt="" loading="lazy"></span>
+      <span class="s-footer__g s-footer__g--arcsteal2"><img src="assets/illus-arcs-teal-2.svg" alt="" loading="lazy"></span>
+    </div>
+    <div class="s-footer__il s-footer__il--2">
+      <span class="s-footer__g s-footer__g--dotswhite1"><img src="assets/illus-dots-white-1.svg" alt="" loading="lazy"></span>
+    </div>
+  </div>
+  <div class="s-footer__inner">
+    <div class="s-footer__columns">
+      <div class="s-footer__brand">
+        <a class="s-footer__logo" href="#" aria-label="Inbound Agency home">
+          <img src="assets/47-footer-logo-mark.svg" alt="" width="40" height="40">
+          <span class="s-footer__wordmark"><span class="s-footer__word">Inbound</span><span class="s-footer__sub">AGENCY</span></span>
+        </a>
+        <p class="s-footer__about">We design and build high-converting landing pages for ambitious teams, combining clear strategy, thoughtful design and measurable results.</p>
+      </div>
+      <div class="s-footer__col">
+        <h3 class="s-footer__heading">Company</h3>
+        <ul class="s-footer__links">
+          <li><a href="#">About us</a></li>
+          <li><a href="#">Our process</a></li>
+          <li><a href="#">Case studies</a></li>
+          <li><a href="#">Careers</a></li>
+        </ul>
+      </div>
+      <div class="s-footer__col">
+        <h3 class="s-footer__heading">Resources</h3>
+        <ul class="s-footer__links">
+          <li><a href="#">Blog</a></li>
+          <li><a href="#">Free guides</a></li>
+          <li><a href="#">Templates</a></li>
+          <li><a href="#">Help center</a></li>
+        </ul>
+      </div>
+      <div class="s-footer__col s-footer__col--contact">
+        <h3 class="s-footer__heading">Contact</h3>
+        <ul class="s-footer__links">
+          <li><a href="mailto:hello@inboundagency.com">hello@inboundagency.com</a></li>
+          <li><a href="tel:+15550123456">+1 (555) 012-3456</a></li>
+          <li><address class="s-footer__address">908 New Hampshire Avenue NW, Suite 100, Washington, DC 20037</address></li>
+        </ul>
+      </div>
+    </div>
+    <hr class="s-footer__rule">
+    <div class="s-footer__bottom">
+      <p class="s-footer__copy">&copy; 2026 Inbound Agency. All rights reserved.</p>
+      <ul class="s-footer__legal">
+        <li><a href="#">Privacy policy</a></li>
+        <li><a href="#">Terms of service</a></li>
+        <li><a href="#">Cookies</a></li>
+      </ul>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>

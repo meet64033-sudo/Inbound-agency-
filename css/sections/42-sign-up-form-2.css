@@ -1,0 +1,20 @@
+/* 42 sign up form 2 */
+.s-sign-up-form-2{background:#f6f6f6;padding:72px 24px}
+.s-sign-up-form-2 .s-sign-up-form-2__bg{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.s-sign-up-form-2 .s-sign-up-form-2__il{position:absolute;width:360px;height:360px;overflow:hidden}
+.s-sign-up-form-2 .s-sign-up-form-2__g{position:absolute}
+.s-sign-up-form-2 .s-sign-up-form-2__g img{position:absolute;left:0;top:0;width:100%;height:100%;max-width:none}
+.s-sign-up-form-2 .s-sign-up-form-2__il--1{right:-90px;top:-50px;opacity:0.5}
+.s-sign-up-form-2 .s-sign-up-form-2__g--wavesamber1{inset:15.84% 0}
+.s-sign-up-form-2 .s-sign-up-form-2__g--wavesamber1 img{left:-0.28%;top:-0.41%;width:100.56%;height:100.82%}
+.s-sign-up-form-2 .s-sign-up-form-2__il--2{left:-90px;bottom:-50px;opacity:0.5}
+.s-sign-up-form-2 .s-sign-up-form-2__g--arcsteal1{inset:5.56% 8.33% 0 0}
+.s-sign-up-form-2 .s-sign-up-form-2__g--arcsteal1 img{left:-0.3%;top:-0.29%;width:100.60%;height:100.58%}
+.s-sign-up-form-2 .s-sign-up-form-2__g--arcsteal2{inset:9.72% 8.89% 8.89% 9.72%}
+.s-sign-up-form-2 .s-sign-up-form-2__container{display:flex;flex-direction:column;align-items:center;gap:16px;max-width:560px}
+.s-sign-up-form-2 .s-sign-up-form-2__title{font:700 26px/1.308 var(--font-body);color:var(--navy);text-align:center;width:100%}
+.s-sign-up-form-2 .s-sign-up-form-2__lead{font:300 15px/1.6 var(--font-body);color:#3b4558;text-align:center;width:100%}
+.s-sign-up-form-2 .s-sign-up-form-2__fields{display:flex;flex-wrap:wrap;gap:12px;width:100%}
+.s-sign-up-form-2 .s-sign-up-form-2__field{flex:1 0 140px;min-width:140px}
+.s-sign-up-form-2 .s-sign-up-form-2__btn{width:100%;padding:14px 28px}
+@media (max-width:767px){.s-sign-up-form-2{padding:48px 20px}.s-sign-up-form-2 .s-sign-up-form-2__title{font-size:22px}.s-sign-up-form-2 .s-sign-up-form-2__il{display:none}.s-sign-up-form-2 .s-sign-up-form-2__field{flex-basis:100%}}

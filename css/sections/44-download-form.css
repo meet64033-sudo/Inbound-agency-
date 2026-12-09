@@ -1,0 +1,25 @@
+/* 44 download form */
+.s-download-form{background:#e3f5f5;padding:88px 24px}
+.s-download-form .s-download-form__bg{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.s-download-form .s-download-form__il{position:absolute;width:360px;height:360px;overflow:hidden}
+.s-download-form .s-download-form__g{position:absolute}
+.s-download-form .s-download-form__g img{position:absolute;left:0;top:0;width:100%;height:100%;max-width:none}
+.s-download-form .s-download-form__il--1{right:-90px;top:-50px;opacity:0.5}
+.s-download-form .s-download-form__g--ringsteal1{inset:2.78%}
+.s-download-form .s-download-form__g--ringsteal1 img{left:-0.29%;top:-0.29%;width:100.58%;height:100.58%}
+.s-download-form .s-download-form__g--ringsteal2{inset:15% 7.22% 15% 14.44%}
+.s-download-form .s-download-form__il--2{left:-90px;bottom:-50px;opacity:0.5}
+.s-download-form .s-download-form__g--wavesorange1{inset:15.84% 0}
+.s-download-form .s-download-form__g--wavesorange1 img{left:-0.28%;top:-0.41%;width:100.56%;height:100.82%}
+.s-download-form .s-download-form__container{display:flex;flex-wrap:wrap;align-items:center;gap:72px;max-width:1100px}
+.s-download-form .s-download-form__copy{flex:1 0 264px;min-width:264px;display:flex;flex-direction:column;align-items:flex-start;gap:18px}
+.s-download-form .s-download-form__eyebrow{background:#fff;color:var(--navy)}
+.s-download-form .s-download-form__title{font:700 36px/1.278 var(--font-body);color:var(--navy)}
+.s-download-form .s-download-form__lead{font:300 17px/1.647 var(--font-body);color:#3b4558}
+.s-download-form .s-download-form__card{flex:1 0 264px;min-width:264px;max-width:480px;display:flex;flex-direction:column;gap:16px;padding:36px;background:#fff;border-radius:16px;box-shadow:0 16px 40px -8px rgba(13,36,69,.2)}
+.s-download-form .s-download-form__row{display:flex;flex-wrap:wrap;gap:14px;width:100%}
+.s-download-form .s-download-form__field{flex:1 0 120px;min-width:120px}
+.s-download-form .s-download-form__card>.s-download-form__field{flex:none}
+.s-download-form .s-download-form__btn{width:100%;padding:14px 28px}
+@media (max-width:1024px){.s-download-form{padding:72px 24px}.s-download-form .s-download-form__container{gap:48px}.s-download-form .s-download-form__card{max-width:none}}
+@media (max-width:767px){.s-download-form{padding:56px 20px}.s-download-form .s-download-form__title{font-size:28px}.s-download-form .s-download-form__lead{font-size:16px}.s-download-form .s-download-form__il{display:none}.s-download-form .s-download-form__card{padding:24px 20px;flex-basis:100%}.s-download-form .s-download-form__copy{flex-basis:100%}}

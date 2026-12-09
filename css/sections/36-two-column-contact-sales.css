@@ -1,0 +1,44 @@
+.s-two-column-contact-sales .s-two-column-contact-sales__ill{position:absolute;width:360px;height:360px;opacity:0.5;overflow:hidden}
+.s-two-column-contact-sales .s-two-column-contact-sales__ill--tl{left:-90px;top:-50px}
+.s-two-column-contact-sales .s-two-column-contact-sales__ill--tr{right:-90px;top:-50px}
+.s-two-column-contact-sales .s-two-column-contact-sales__ill--bl{left:-90px;bottom:-50px}
+.s-two-column-contact-sales .s-two-column-contact-sales__ill--br{right:-90px;bottom:-50px}
+.s-two-column-contact-sales .s-two-column-contact-sales__piece{position:absolute;display:block}
+.s-two-column-contact-sales .s-two-column-contact-sales__piece img{position:absolute;inset:0;width:100%;height:100%;max-width:none}
+.s-two-column-contact-sales .s-two-column-contact-sales__piece--crosses1{inset:7.78%}
+.s-two-column-contact-sales .s-two-column-contact-sales__piece--crosses1 img{inset:-0.33%;width:auto;height:auto}
+.s-two-column-contact-sales .s-two-column-contact-sales__piece--blob1{inset:2.78% 2.78% 13.89% 13.89%}
+.s-two-column-contact-sales .s-two-column-contact-sales__piece--blob2{inset:27.78% 27.78% 11.11% 11.11%}
+.s-two-column-contact-sales .s-two-column-contact-sales__piece--blob2 img{inset:-0.45%;width:auto;height:auto}
+.s-two-column-contact-sales .s-two-column-contact-sales__piece--blob3{inset:10.56% 7.78% 81.67% 9.44%}
+.s-two-column-contact-sales .s-two-column-contact-sales__container{display:flex;flex-direction:column;align-items:center;gap:56px;max-width:1100px}
+.s-two-column-contact-sales .s-two-column-contact-sales__heading{display:flex;flex-direction:column;align-items:center;gap:16px;width:100%;text-align:center}
+.s-two-column-contact-sales .s-two-column-contact-sales__eyebrow{background:#e3f5f5;color:var(--navy)}
+.s-two-column-contact-sales .s-two-column-contact-sales__title{font:700 38px/1.263 var(--font-body);color:var(--navy);max-width:820px}
+.s-two-column-contact-sales .s-two-column-contact-sales__sub{font:300 18px/1.611 var(--font-body);color:#3b4558;max-width:760px}
+.s-two-column-contact-sales .s-two-column-contact-sales__divider{display:block;width:72px;height:4px;border-radius:2px;background:var(--teal)}
+.s-two-column-contact-sales .s-two-column-contact-sales__panels{display:flex;flex-wrap:wrap;gap:24px;width:100%}
+.s-two-column-contact-sales .s-two-column-contact-sales__panel{flex:1 0 0;min-width:264px;display:flex;flex-direction:column;align-items:center;gap:16px;padding:48px 40px;background:#f1f4f9;border-radius:14px;text-align:center}
+.s-two-column-contact-sales .s-two-column-contact-sales__icon{width:56px;height:56px}
+.s-two-column-contact-sales .s-two-column-contact-sales__panel-title{font:600 24px/normal var(--font-body);color:var(--navy)}
+.s-two-column-contact-sales .s-two-column-contact-sales__panel-text{font:400 16px/1.625 var(--font-body);color:#3b4558}
+.s-two-column-contact-sales .s-two-column-contact-sales__contact{display:flex;flex-direction:column;gap:4px;width:100%;color:var(--navy)}
+.s-two-column-contact-sales .s-two-column-contact-sales__phone{font:600 17px/normal var(--font-body)}
+.s-two-column-contact-sales .s-two-column-contact-sales__email{font:400 16px/normal var(--font-body);overflow-wrap:anywhere}
+.s-two-column-contact-sales .s-two-column-contact-sales__panel .btn{width:100%;padding-top:14px;padding-bottom:14px}
+@media (max-width:1024px){
+  .s-two-column-contact-sales .s-two-column-contact-sales__panel{padding:40px 28px}
+}
+@media (max-width:767px){
+  .s-two-column-contact-sales.section{padding:56px 20px}
+  .s-two-column-contact-sales .s-two-column-contact-sales__container{gap:40px}
+  .s-two-column-contact-sales .s-two-column-contact-sales__title{font-size:32px}
+  .s-two-column-contact-sales .s-two-column-contact-sales__sub{font-size:16px}
+  .s-two-column-contact-sales .s-two-column-contact-sales__ill{display:none}
+  .s-two-column-contact-sales .s-two-column-contact-sales__panels{flex-direction:column;flex-wrap:nowrap}
+  .s-two-column-contact-sales .s-two-column-contact-sales__panel{flex:none;min-width:0;padding:32px 24px}
+  .s-two-column-contact-sales .s-two-column-contact-sales__panel-title{font-size:22px}
+}
+@media (max-width:480px){
+  .s-two-column-contact-sales .s-two-column-contact-sales__title{font-size:28px}
+}

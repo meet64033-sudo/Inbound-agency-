@@ -1,0 +1,24 @@
+.s-ebook-download-band{background:var(--navy);color:#fff}
+.s-ebook-download-band.section{padding:88px 24px}
+.s-ebook-download-band .s-ebook-download-band__ill{position:absolute;width:360px;height:360px;opacity:0.35;overflow:hidden}
+.s-ebook-download-band .s-ebook-download-band__ill--tl{left:-90px;top:-50px}
+.s-ebook-download-band .s-ebook-download-band__ill--tr{right:-90px;top:-50px}
+.s-ebook-download-band .s-ebook-download-band__ill--bl{left:-90px;bottom:-50px}
+.s-ebook-download-band .s-ebook-download-band__ill--br{right:-90px;bottom:-50px}
+.s-ebook-download-band .s-ebook-download-band__piece{position:absolute;display:block}
+.s-ebook-download-band .s-ebook-download-band__piece img{position:absolute;inset:0;width:100%;height:100%;max-width:none}
+.s-ebook-download-band .s-ebook-download-band__piece--rings1{inset:2.78%}
+.s-ebook-download-band .s-ebook-download-band__piece--rings1 img{inset:-0.29%;width:auto;height:auto}
+.s-ebook-download-band .s-ebook-download-band__piece--rings2{inset:15% 7.22% 15% 14.44%}
+.s-ebook-download-band .s-ebook-download-band__piece--waves1{inset:15.84% 0}
+.s-ebook-download-band .s-ebook-download-band__piece--waves1 img{inset:-0.41% -0.28%;width:auto;height:auto}
+.s-ebook-download-band .s-ebook-download-band__container{display:flex;flex-direction:column;align-items:center;gap:18px;max-width:720px;text-align:center}
+.s-ebook-download-band .s-ebook-download-band__title{font:700 36px/1.278 var(--font-body);color:#fff;max-width:560px}
+.s-ebook-download-band .s-ebook-download-band__text{font:300 17px/1.647 var(--font-body);color:#fff}
+@media (max-width:767px){
+  .s-ebook-download-band.section{padding:56px 20px}
+  .s-ebook-download-band .s-ebook-download-band__ill{display:none}
+  .s-ebook-download-band .s-ebook-download-band__title{font-size:28px}
+  .s-ebook-download-band .s-ebook-download-band__text{font-size:16px}
+  .s-ebook-download-band .btn{width:100%}
+}
